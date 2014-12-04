@@ -1,0 +1,12 @@
+<p style="text-align: justify;">Các thuê bao Mobifone đang sử dụng <em><strong>gói Q-Student</strong></em> khi đăng ký 3G gói cước tối đa sẽ tự động được chuyển sang <strong><a title="đăng ký gói miu cho sinh viên" href="http://dangky3g.net/dang-ky-goi-miu-danh-cho-sim-sinh-vien/" target="_blank">đăng ký gói MIU cho sinh viên</a></strong>, chỉ với 50.000 đ/tháng thuê bao sẽ được hưởng nhiều ưu đãi hấp dẫn đi kèm với gói dịch vụ 3G.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2014/11/dang-ky-miu-cho-sinh-vien.jpg"><img class="size-full wp-image-883 aligncenter" src="http://dangky3g.net/wp-content/uploads/2014/11/dang-ky-miu-cho-sinh-vien.jpg" alt="dang-ky-miu-cho-sinh-vien" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Đăng ký gói MIU cho sinh viên Mobifone bằng SMS</h2>
+<p style="text-align: justify;"><strong>Soạn tin:</strong> <span style="color: #ff0000;"><strong>DK MIU</strong></span> gửi <span style="color: #ff0000;">7089</span></p>
+<p style="text-align: justify;">Khi xác định được chủ thuê bao sử dụng sim Sinh viên hệ thống sẽ tự động chuyển sang <a title="đăng ký gói miu" href="http://dangky3g.net/cach-dang-ky-3g-goi-miu-mobifone/" target="_blank">gói MIU</a>.</p>
+
+<h2 style="text-align: justify;">Nội dung dịch vụ 3G MIU Mobifone</h2>
+<p style="text-align: justify;">Tất cả thuê bao Mobifone đang sử dụng gói cước ưu đãi cho sinh viên Q-Student khi <em>đăng ký gói MIU cho sinh viên</em> được sử dụng 3G không giới hạn với giá cước trọn gói chỉ 50.000 đồng/tháng.</p>
+<p style="text-align: justify;"><strong>Được dùng tốc độ tối đa trong:</strong> 600 MB đầu tiên</p>
+<p style="text-align: justify;">Sau khi sử dụng hết dung lượng miễn phí ở tốc độ tối đa, tốc độ truy cập sẽ là tốc độ bình thường.</p>
+<p style="text-align: justify;">Bằng <em><strong>cách đăng ký 3G Mobifone gói MIU cho sinh viên</strong></em>, bạn hoàn toàn yên tâm có thể truy cập Internet, thoải mái lướt web, xem phim… mà không cần bận tâm dung lượng bởi bạn chỉ cần tối đa 50.000đ mỗi tháng mà thôi!</p>
+<p style="text-align: justify;">Tìm hiểu thêm các gói cước khác cho sinh viên tại: <a title="những gói 3g phù hợp cho sinh viên" href="http://dangky3g.net/nhung-goi-3g-mobifone-phu-hop-voi-sinh-vien/" target="_blank">Những gói 3G Mobifone phù hợp với sinh viên</a>.</p>
