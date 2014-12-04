@@ -1,0 +1,13 @@
+<p style="text-align: justify;"><strong>Các thuê bao sinh viên Vinaphone Talk-Student</strong> khi đăng ký sử dụng internet trên di động gói không giới hạn Max sẽ được chuyển sang <strong><a title="đăng ký gói maxs vinaphone" href="http://dangky3g.net/dang-ky-3g-vinaphone-goi-maxs-danh-cho-sinh-vien/" target="_blank">đăng ký gói MaxS Vinaphone</a></strong>, được hưởng nhiều ưu đãi hấp dẫn hơn dành cho sinh viên với chỉ với <em><strong>50.000đ/ tháng</strong></em>.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2014/11/dang-ky-maxs-vinaphone.jpg"><img class="size-full wp-image-868 aligncenter" src="http://dangky3g.net/wp-content/uploads/2014/11/dang-ky-maxs-vinaphone.jpg" alt="dang-ky-maxs-vinaphone" width="600" height="300" /></a>
+<p style="text-align: justify;"><strong>Đăng ký gói MAXS cho sinh viên Vinaphone đơn giản bằng cách nhắn tin</strong></p>
+<p style="text-align: justify;"><strong>Soạn tin:</strong> <span style="color: #ff0000;"><strong>DK MAX</strong></span> gửi <span style="color: #ff0000;">888</span></p>
+<p style="text-align: justify;">Khi xác định được chủ thuê bao sử dụng sim Sinh viên hệ thống sẽ tự động chuyển sang gói Maxs</p>
+
+<h2 style="text-align: justify;">Nội dung dịch vụ 3G Max Vinaphone</h2>
+<p style="text-align: justify;">Tất cả thuê bao Vinaphone đang sử dụng gói cước ưu đãi cho sinh viên Talk-Student khi <em><strong>đăng ký gói MaxS</strong></em> được sử dụng 3G không giới hạn với giá cước trọn gói chỉ 50.000 đồng/tháng.</p>
+<p style="text-align: justify;"><strong>Thuê bao MAX chỉ bị giới hạn về tốc độ</strong></p>
+<p style="text-align: justify;">Trong 600MB đầu tiên: Dung lượng miễn phí sử dụng ở tốc độ tối đa</p>
+<p style="text-align: justify;">Sau khi sử dụng hết dung lượng miễn phí ở tốc độ tối đa, tốc độ truy cập sẽ là tốc độ bình thường.</p>
+<p style="text-align: justify;">Bằng <a title="đăng ký 3g vinaphone" href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-vinaphone/" target="_blank">cách đăng ký 3G Vinaphone</a> gói Maxs, bạn hoàn toàn yên tâm có thể truy cập Internet và sử dụng các phần mềm gọi điện nhắn tin miễn phí như Viber, Line, WhatsApp hay thoải mái lướt web, xem phim… mà không cần bận tâm dung lượng bởi bạn chỉ cần tối đa <em>50.000đ mỗi tháng</em> mà thôi!</p>
+<p style="text-align: justify;"><em>Xem thêm các gói cước Mobifone tương tự tại: <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/" target="_blank">http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/</a></em></p>
