@@ -1,0 +1,11 @@
+<p style="text-align: justify;"><strong><a title="dang ky 3g miu90 mobifone" href="http://dangky3g.net/cach-dang-ky-3g-mobifone-goi-miu90/" target="_blank">Gói 3G Mobifone Miu90</a></strong> là dịch vụ Mobile internet mà Mobifone cung cấp cho các thuê bao di động, khi <em><strong>đăng ký gói Miu90 của Mobifone</strong></em>, chủ thuê bao có thể thoải mái sử dụng 3G với dung lượng không giới hạn chỉ với <span style="color: #ff0000;">90.000</span> đ/tháng.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2014/12/dang-ky-goi-miu90-mobifone.jpg"><img class="size-full wp-image-1020 aligncenter" src="http://dangky3g.net/wp-content/uploads/2014/12/dang-ky-goi-miu90-mobifone.jpg" alt="dang-ky-goi-miu90-mobifone" width="600" height="300" /></a>
+<p style="text-align: justify;"><strong>Đối tượng sử dụng dịch vụ:</strong> Tất cả các thuê bao trả trước và trả sau của Mobifone sử dụng điện thoại hỗ trợ truy cập Internet có thể lựa chọn <a title="đăng ký dịch vụ 3g mobifone" href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/" target="_blank">đăng ký dịch vụ 3g Mobifone</a>.</p>
+
+<h3 style="text-align: justify;">Thuê bao đăng ký 3g gói MIU90 chỉ bị giới hạn về tốc độ:</h3>
+<p style="text-align: justify;"><strong>Trong 950MB đầu tiên:</strong> 7.2Mbps</p>
+<p style="text-align: justify;">Download và 256KB/s cho Upload, Tốc độ cho những MB tiếp theo sẽ tương ứng với tốc độ của E-GPRS.</p>
+<p style="text-align: justify;">Đăng ký nhanh bằng tin nhắn: Soạn <span style="color: #ff0000;"><strong>DK MIU90</strong></span> gởi <span style="color: #ff0000;">7089</span></p>
+<p style="text-align: justify;">Hệ thống sẽ tự động <em><strong>đăng ký 3g cho điện thoại</strong></em> của bạn và trừ <span style="color: #ff0000;">90.000</span>đ cước dịch vụ sau khi hệ thống đã thông báo đăng ký thành công.</p>
+<p style="text-align: justify;">Ngoài ra Mobifone còn cung cấp các <a title="gói cước miu mobifone" href="http://dangky3g.net/cach-dang-ky-3g-goi-miu-mobifone/" target="_blank">gói cước Miu</a> dài hạn hơn với nhiều ưu đãi lớn về dung lượng tốc độ cao, chi tiết tại: <a href="http://dangky3g.net/mobifone-tang-dung-luong-toi-da-voi-3-goi-cuoc-3g-moi/">http://dangky3g.net/mobifone-tang-dung-luong-toi-da-voi-3-goi-cuoc-3g-moi/</a>.</p>
+<p style="text-align: justify;"></p>
