@@ -1,0 +1,10 @@
+<p style="text-align: justify;">Là một trong những gói cước 3G không giới hạn của Mobifone, khi <strong><a title="đăng ký 3g gói 70k mobifone" href="http://dangky3g.net/dang-ky-3g-goi-70kthang-cua-mobifone/" target="_blank">đăng ký 3G gói 70k của Mobifone</a></strong> có tên MIU bạn sẽ được sử dụng Internet miễn phí không giới hạn chỉ với 70.000đ/tháng.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2014/12/dang-ky-goi-miu-mobifone-3.jpg"><img class="size-full wp-image-1251 aligncenter" src="http://dangky3g.net/wp-content/uploads/2014/12/dang-ky-goi-miu-mobifone-3.jpg" alt="dang-ky-goi-miu-mobifone-3" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Cách đăng ký gói 3G MIU 70.000đ/tháng của Mobifone</h2>
+<p style="text-align: center;"><strong>Cú pháp:</strong> <span style="color: #ff0000;"><strong>DK MIU</strong></span> gửi <span style="color: #ff0000;"><strong>7089</strong></span></p>
+<p style="text-align: justify;">Đối tượng sử dụng dịch vụ: Tất cả các thuê bao trả trước và trả sau của Mobifone sử dụng điện thoại hỗ trợ truy cập Internet có thể lựa chọn sử dụng dịch vụ 3g Mobifone.</p>
+<p style="text-align: justify;"><strong>Thuê bao đăng ký 3g gói MIU chỉ bị giới hạn về tốc độ:</strong></p>
+<p style="text-align: justify;"><strong>Trong 600MB đầu tiên:</strong> 7.2Mbps</p>
+<p style="text-align: justify;">Download và 256KB/s cho Upload, Tốc độ cho những MB tiếp theo sẽ tương ứng với tốc độ của E-GPRS.</p>
+<p style="text-align: justify;">Sau khi <em><strong>đăng ký gói MIU 70k/tháng</strong></em> hệ thống sẽ gửi thông báo <a title="đăng ký gói cước 3g mobifone" href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/" target="_blank">đăng ký gói cước 3G Mobifone</a> thành công và trừ trong tài khoản của bạn 70.000đ phí dịch vụ.</p>
+<p style="text-align: justify;">Nếu bạn không hài lòng với 600MB tốc độ cao, có thể thử <a title="đăng ký gói 3miu mobifone" href="http://dangky3g.net/dang-ky-3g-mobifone-goi-3miu/" target="_blank">đăng ký gói 3MIU Mobifone</a> để được hưởng thêm số MB tốc độ cao mà không bị tăng thêm chi phí!!!</p>
