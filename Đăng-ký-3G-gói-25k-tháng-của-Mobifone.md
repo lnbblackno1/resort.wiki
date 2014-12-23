@@ -1,0 +1,10 @@
+<p style="text-align: justify;">Để đáp ứng nhu cầu sử dụng 3G ở mức vừa phải, Mobifone cho phép thuê bao <strong><a title="đăng ký 3g mobi 25k tháng" href="http://dangky3g.net/dang-ky-3g-goi-25kthang-cua-mobifone/" target="_blank">đăng ký 3G gói 25k/tháng</a></strong>. Khi đăng ký gói 3G M25 này bạn sẽ có ngay 150MB lưu lượng 3G sử dụng trong vòng 1 tháng.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2014/12/dang-ky-3g-mobifone-m25-2.jpg"><img class="size-full wp-image-1264 aligncenter" src="http://dangky3g.net/wp-content/uploads/2014/12/dang-ky-3g-mobifone-m25-2.jpg" alt="dang-ky-3g-mobifone-m25-2" width="600" height="300" /></a>
+<p style="text-align: justify;">Nếu bạn đang là học sinh, sinh viên và có nhu cầu sử dụng internet ngay trên chiếc điện thoại của mình và phù hợp với túi tiền thì <a title="đăng ký gói m25 mobifone" href="http://dangky3g.net/dang-ky-3g-goi-m25-cua-mobifone/" target="_blank">gói cước M25 </a>chỉ với 25.000đ/tháng sử dụng là phù hợp nhất.</p>
+
+<h2 style="text-align: justify;">Đăng ký 3G gói 25/tháng của Mobifone bằng SMS</h2>
+<p style="text-align: center;"><strong>Cú pháp:</strong> <span style="color: #ff0000;"><strong>DK M25</strong></span> Gửi <span style="color: #ff0000;"><strong>7089</strong></span> (500đ/tin nhắn)</p>
+<p style="text-align: justify;">Phí tin nhắn đến 7089 là 500đ.</p>
+<p style="text-align: justify;">Tương tự muốn đăng ký các gói cước 3g khác của Mobifone thì thay gói M25 bằng gói muốn đăng ký.</p>
+<p style="text-align: justify;">Lưu ý: Khi sử dụng hết 150MB lưu lượng miễn phí, bạn vẫn có thể tiếp tục sử dụng <a title="đăng ký 3g mobifone" href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/" target="_blank">3G Mobifone</a> với cước phí vượt mức là 25đ/50kb. Chúc các bạn đăng ký thành công!!!</p>
+<p style="text-align: justify;"></p>
