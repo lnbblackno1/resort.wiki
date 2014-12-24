@@ -1,0 +1,10 @@
+<p style="text-align: justify;">Đối với những thuê bao muốn sử dụng 3G một cách thoải mái mà không cần quan tâm tới dung lượng thì <strong><a href="http://dangky3g.net/dang-ky-3g-goi-200kthang-cua-mobifone/">gói 3G 200k/tháng của Mobifone</a></strong> chắc chắn là một sự lựa chọn đúng đắn.</p>
+<p style="text-align: justify;">Khi đăng ký gói <a href="http://dangky3g.net/dang-ky-3g-goi-bmiu-cua-mobifone/">BMIU</a> 200k/tháng chủ thuê bao sẽ được sử dụng mobile internet tốc độ cao với dung lượng tới tận 3GB và không phát sinh cước sau gói khi sử dụng với dung lượng thấp hơn. Đây là gói dung lượng lớn nhất trong các <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">gói cước 3G Mobifone</a>.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2014/12/3g-mobifone-goi-bmiu-2.jpg"><img class="size-full wp-image-1287 aligncenter" src="http://dangky3g.net/wp-content/uploads/2014/12/3g-mobifone-goi-bmiu-2.jpg" alt="3g-mobifone-goi-bmiu-2" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Đăng ký 3G gói 200k BMIU của Mobifone bằng SMS</h2>
+<p style="text-align: justify;"><strong>Soạn tin theo cú pháp</strong>: <span style="color: #ff0000;"><strong>DK BMIU</strong></span> Gửi <span style="color: #ff0000;"><strong>7089</strong></span> (500đ)</p>
+<p style="text-align: justify;">Sau khi đăng ký hệ thống sẽ gửi tin nhắn thông báo đăng ký thành công vào số điện thoại đã đăng ký.</p>
+<p style="text-align: justify;"><strong>Nội dung gói cước BMIU</strong></p>
+<p style="text-align: justify;">Dung lượng sử dụng hàng tháng: 3GB dung lượng với tốc độ cao 7,2 Mbps.</p>
+<p style="text-align: justify;">Cước phát sinh ngoài gói: 0đ/50Kb – Không tốn phí phát sinh, sử dụng miễn phí internet với tốc độ thấp.</p>
+<p style="text-align: justify;">Giá cước sử dụng: 200.000đ/ tháng kể từ ngày đăng ký thành công.</p>
