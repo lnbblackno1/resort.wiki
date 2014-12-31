@@ -1,0 +1,10 @@
+<p style="text-align: justify;">Vừa qua, <strong><a title="khách hàng trúng giải cào nhiều trúng lớn" href="http://dangky3g.net/cao-nhieu-trung-lon-co-ten-2-khach-hang-may-man-dau-tien/" target="_blank">2 khách hàng may mắn trúng giải nhất</a></strong> chương trình khuyến mãi Cào nhiều trúng lớn đã được Mobifone trao thưởng mỗi giải 1 chiếc điện thoại Samsung Galaxy Note 4 đó là anh <strong>Bùi Hoàng Lộc</strong> (quận Tân Bình, TP. Hồ Chí Minh) và anh <strong>Lê Hoàng Vũ</strong> (Giồng Riềng, Kiên Giang).</p>
+<a href="http://dangky3g.net/wp-content/uploads/2014/12/trao-thuong-cao-nhieu-trung-lon.jpg"><img class="size-full wp-image-1325 aligncenter" src="http://dangky3g.net/wp-content/uploads/2014/12/trao-thuong-cao-nhieu-trung-lon.jpg" alt="trao-thuong-cao-nhieu-trung-lon" width="600" height="300" /></a>
+<p style="text-align: justify;">Từ ngày 01/12/2014 đến 15/01/2015 chương trình khuyến mại Cào nhiều trúng lớn được <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">nhà mạng MobiFone</a> triển khai dành cho tất cả các thuê bao MobiFone với tổng giá trị giải thưởng lên tới 71 tỷ đồng.</p>
+<p style="text-align: justify;">Bạn chỉ cần mua thẻ nạp được in theo mẫu thiết kế riêng của chương trình và cào thẻ là có thể tham gia chương trình và có cơ hội trúng nhiều giải thưởng có giá trị của chương trình:</p>
+<p style="text-align: justify;">- <strong>35 giải Nhất:</strong> Điện thoại Samsung Galaxy Note 4</p>
+<p style="text-align: justify;">- <strong>350 giải Nhì:</strong> điện thoại M9001</p>
+<p style="text-align: justify;">- <strong>350.000 giải Ba:</strong> cộng 100.000đ vào tài khoản</p>
+<p style="text-align: justify;">- <strong>3.500.000 giải Khuyến khích:</strong> cộng 10.000đ vào tài khoản</p>
+<p style="text-align: justify;">Vẫn còn rất nhiều giải thưởng hấp dẫn đang chờ bạn, nhanh tay nạp thẻ ngay hôm nay bạn nhé!</p>
+<p style="text-align: justify;">Tím hiểu về chương trình tại <a href="http://dangky3g.net/san-sam-sung-galaxy-note-4-voi-cao-nhieu-trung-lon-cua-mobifone/">Săn Sam sung galaxy note 4 với Cào nhiều – Trúng lớn của Mobifone</a> hoặc liên hệ tổng đài 9090.</p>
