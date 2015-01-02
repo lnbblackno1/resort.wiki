@@ -1,0 +1,10 @@
+<p style="text-align: justify;"><strong><a title="d5 mobifone" href="http://dangky3g.net/dang-ky-goi-3g-d5-gia-5-000dngay-mobifone/" target="_blank">Gói D5 Mobifone</a></strong> là gói cước 3G nhiều thuê bao quan tâm trong thời gian gần đây, khi <strong><em>đăng ký gói D5 với 5.000đ/ngày</em></strong> bạn sẽ có ngay 1.GB dung lượng miễn phí tốc độ cao sử dụng trong 24h.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2014/12/d5-mobifone.jpg"><img class="size-full wp-image-1346 aligncenter" src="http://dangky3g.net/wp-content/uploads/2014/12/d5-mobifone.jpg" alt="d5-mobifone" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Cách đăng ký gói D5 5.000đ/ngày Mobifone</h2>
+<p style="text-align: justify;"><strong>Soạn:</strong> <span style="color: #ff0000;"><strong>D5</strong></span> gửi <span style="color: #ff0000;"><strong>999</strong></span></p>
+<p style="text-align: justify;">Cước phát sinh sau gói: 25đ/50kb</p>
+<p style="text-align: justify;"><strong>Để hủy các bạn soạn SMS:</strong> <span style="color: #ff0000;"><strong>HUY D5</strong></span> gửi <span style="color: #ff0000;"><strong>999</strong></span></p>
+<p style="text-align: justify;"><strong>Gói cước tự động gia hạn</strong></p>
+<p style="text-align: justify;"><strong>Lưu ý:</strong> Gói cước chỉ áp dụng cho các thuê bao nhận được tin nhắn thông báo gói cước D5 của Mobifone và chưa <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">đăng ký gói 3G Mobifone</a> khác.</p>
+<p style="text-align: justify;">Dung lượng miễn phí tốc độ cao của gói D5 chỉ được sử dụng trong thời hạn 24h các bạn nhé.</p>
+<p style="text-align: justify;">Tìm hiểu gói cước <a href="http://dangky3g.net/dang-ky-3g-goi-70kthang-cua-mobifone/">3G Mobifone 70k/tháng</a> để có thể sử dụng 3G miễn phí mà không phải lo cước phát sinh nhé!!!</p>
