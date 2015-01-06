@@ -1,0 +1,14 @@
+<p style="text-align: justify;">Ngày nay <strong><a href="http://dangky3g.net/tag/3g/">dịch vụ 3G</a></strong> không còn quá xa lạ đối với các chủ thuê bao, với sự phát triển vượt bậc, 3G ngày càng đóng vai trò quan trọng giúp các bạn trẻ sử dụng smartphone hay máy tính bảng trong việc phục vụ nhu cầu học tập,  liên lạc, giải trí mọi lúc mọi nơi.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2014/12/gioi-tre-su-dung-3g.jpg"><img class="size-full wp-image-1351 aligncenter" src="http://dangky3g.net/wp-content/uploads/2014/12/gioi-tre-su-dung-3g.jpg" alt="gioi-tre-su-dung-3g" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Kết nối bạn bè</h2>
+<p style="text-align: justify;">Hiện nay 3G đóng vai trò không thể thiếu trong việc cập nhật tin tức, trao đổi thông tin với bạn bè trên mạng xã hội… ngoài ra sự phát triển không ngừng của các ứng dụng nhắn tin, gọi điện miễn phí cũng đóng góp 1 phần không nhỏ vào tầm quan trọng của dịch vụ 3G</p>
+
+<h2 style="text-align: justify;">Giải pháp tiết kiệm</h2>
+<p style="text-align: justify;">Đối với sinh viên học xa nhà thì 3G thực sự là một cứu cánh để giữ liên lạc với gia đình và người thân mà không tốn quá nhiều chi phí. Việc sử dụng 3G để liên lạc với gia đình giúp tiết kiệm rất nhiều chi phí thay vì sử dụng các dịch vụ khác. Hiện nay, các bạn trẻ dù đi học tập, làm việc ở những nơi có khoảng cách xa xôi về địa lý vẫn có thể cập nhật thông tin nhanh chóng về các thành viên trong gia đình.</p>
+
+<h2 style="text-align: justify;">“Trợ thủ” cho buổi hẹn hò</h2>
+<p style="text-align: justify;">Cùng với sự phát triển rộng rãi của dịch vụ 3G, các bạn trẻ giờ đây đã có thể dễ dàng tìm kiếm ngay lập tức các địa điểm phù hợp với buổi hẹn hò của mình, cũng như được chỉ dẫn từ ứng dụng bản đồ trên smartphone để rút ngắn thời gian di chuyển.</p>
+
+<h2 style="text-align: justify;">Sự nâng cấp không ngừng của nhà cung cấp</h2>
+<p style="text-align: justify;">Nắm bắt được nhu cầu của giới trẻ, <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">3G MobiFone</a> luôn chú trọng cải tiến và nâng cao chất lượng mạng. Mới đây, nhà mạng này đã tăng thêm 500 trạm phát sóng mới để chất lượng mạng 3G tốt và nhanh hơn. Bên cạnh đó, MobiFone cũng triển khai nhiều <a href="http://dangky3g.net/dang-ky-goi-miu-danh-cho-sim-sinh-vien/">gói cước 3G dành cho sinh viên</a>, học sinh chất lượng ổn định với mức phí rẻ để đáp ứng nhu cầu học tập, vui chơi, giải trí của giới trẻ.</p>
+<p style="text-align: justify;">Đặc biệt, MobiFone còn liên tục triển khai nhiều chương trình khuyến mại hấp dẫn. Trong đó có thể kể đến <a href="http://dangky3g.net/dang-ky-goi-3g-d5-gia-5-000dngay-mobifone/">gói cước “siêu rẻ” chỉ 5.000đ/ngày</a> dành cho các bạn trẻ có nhu cầu sử dụng trong thời gian ngắn. Từ 9/11/2014 đến 6/2/2015, MobiFone cũng miễn phí chu kỳ đầu tiên cho người dùng.</p>
