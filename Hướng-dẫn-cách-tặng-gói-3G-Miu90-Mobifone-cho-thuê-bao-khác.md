@@ -1,0 +1,10 @@
+<p style="text-align: justify;">Từ ngày <span style="color: #ff0000;"><strong>01/10/2014</strong></span> Mobifone cung cấp gói cước không giới hạn dung lượng MIU90. <a href="http://dangky3g.net/cach-dang-ky-3g-mobifone-goi-miu90/">Gói Miu90 Mobifone</a> có giá: <span style="color: #ff0000;"><strong>90.000đ/30 ngày</strong></span>. Dung lượng miễn phí tốc độ cao là <span style="color: #ff0000;"><strong>950MB</strong></span>. Sau đó hạ băng thông truy cập mạng tiếp vẫn được miễn phí. Bạn có thể <strong><a title="tặng gói miu90" href="http://dangky3g.net/huong-dan-cach-tang-goi-3g-miu90-mobifone-cho-thue-bao-khac/" target="_blank">tặng gói MIU90</a></strong> cho người khác với hướng dẫn dưới đây.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2014/12/tang-goi-miu90.jpg"><img class="size-full wp-image-1370 aligncenter" src="http://dangky3g.net/wp-content/uploads/2014/12/tang-goi-miu90.jpg" alt="tang-goi-miu90" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Để đăng ký gói MIU90 thuê bao soạn tin nhắn</h2>
+<p style="text-align: justify;">Soạn: <span style="color: #ff0000;"><strong>DK MIU90</strong></span> gửi <span style="color: #ff0000;"><strong>7089</strong></span></p>
+<p style="text-align: justify;">Ngoài ra bạn còn có thể tặng gói cước này cho người khác rất đơn giản.</p>
+
+<h2 style="text-align: justify;">Cách tặng gọi MIU90 Mobifone</h2>
+<p style="text-align: justify;">Soạn: <span style="color: #ff0000;"><strong>TANG</strong> <strong>MIU90 SDT</strong></span> gửi <span style="color: #ff0000;"><strong>999</strong></span></p>
+<p style="text-align: justify;">Hiện nay Mobifone đang có chương trình khuyến mãi tăng dung lượng tối đa từ 950MB lên 1.5GB, nên hãy đăng ký nhanh nhất có thể nhé!</p>
+<p style="text-align: justify;">Bạn cũng có thể tìm hiểu cách hủy gói cước MIU90 tại bài viết: <a href="http://dangky3g.net/cach-huy-goi-cuoc-3g-miu90-cua-mobifone/">http://dangky3g.net/cach-huy-goi-cuoc-3g-miu90-cua-mobifone/</a>.</p>
