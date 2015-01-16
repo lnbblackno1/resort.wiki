@@ -1,0 +1,13 @@
+<p style="text-align: justify;">Kể từ ngày <span style="color: #ff0000;"><strong>08/01/2015</strong></span> đến <span style="color: #ff0000;"><strong>31/03/2015</strong></span>, thuê bao sẽ nhận khuyến mãi miễn phí 30 ngày <strong><a title="tặng gói xem phim hdviet" href="http://dangky3g.net/tang-goi-hdviet-khi-dang-ky-3g-goi-m120-bmiu-mobifone/" target="_blank">xem phim trực tuyến chất lượng cao trên HDViet</a></strong> khi đăng ký 3G Mobifone gói M120 hay BMIU.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/tang-goi-hdviet.png"><img class="size-full wp-image-1656 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/tang-goi-hdviet.png" alt="tang-goi-hdviet" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Cách đăng ký 3G nhận khuyến mãi HDViet</h2>
+<p style="text-align: justify;"><strong>Để đăng ký thuê bao chỉ cần soạn SMS:</strong></p>
+<p style="text-align: justify;"><strong><span style="color: #993366;">Gói cước 3G Mobifone M120</span>:</strong>  <strong><span style="color: #ff0000;">DK1</span> <span style="color: #0000ff;">M120</span></strong> gửi <span style="color: #ff0000;"><strong>7089</strong></span></p>
+<p style="text-align: justify;"><strong>Giá cước:</strong> 120.000 đ/tháng.</p>
+<p style="text-align: justify;"><strong>Dung lượng:</strong> 1,5 GB.</p>
+<p style="text-align: justify;"><strong><span style="color: #993366;">Gói cước 3G Mobifone BMIU</span>:</strong> <strong><span style="color: #ff0000;">DK1</span> <span style="color: #0000ff;">BMIU</span></strong> gửi <span style="color: #ff0000;"><strong>7089</strong></span></p>
+<p style="text-align: justify;"><strong>Giá cước:</strong> 200.000 đ/tháng.</p>
+<p style="text-align: justify;"><strong>Dung lượng:</strong> 3GB.</p>
+<p style="text-align: justify;">Sau khi <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">đăng ký 3G Mobi</a>, thuê bao sẽ nhận được tin nhắn chứa mật khẩu &amp; tài khoản truy cập website: www.hdviet.com để giải trí cùng các các bộ phim bom tấn đặc sắc với chất lượng HD hoàn toàn miễn phí trong vòng 30 ngày.</p>
+<p style="text-align: justify;">Sau khi hết 1 tháng, nếu bạn tiếp tục gia hạn <a href="http://dangky3g.net/dang-ky-3g-goi-m120-mobifone/">gói cước M120 Mobifone</a> hay BMIU thì sẽ tiếp tục được khuyến mãi xem phim miễn phí trên HDViet.</p>
+<p style="text-align: justify;">Chúc các bạn có những giây phút giải trí thoải mái nhất!!!</p>
