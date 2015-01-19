@@ -1,0 +1,14 @@
+<p style="text-align: justify;">Vừa qua, Mobifone bổ sung vào các gói cước 3G tối đa của mình <strong><a title="gói 3m120 mobifone" href="http://dangky3g.net/dang-ky-3g-goi-3m120-mobifone/" target="_blank">gói cước 3M120</a></strong> với thời gian sử dụng và lưu lượng tối đa được tăng đáng kể. Chỉ cần soạn tin <strong><span style="color: #ff0000;">DK1</span> <span style="color: #0000ff;">3M120</span></strong> gửi <span style="color: #ff0000;"><strong>7089</strong></span> là bạn đã có ngay <strong><span style="color: #ff0000;">1,95GB</span></strong> lưu lượng/tháng liên tục trong 3 tháng với chi phí là 360.000đ/3 tháng.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-3m120.jpg"><img class="size-full wp-image-1682 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-3m120.jpg" alt="3g-goi-3m120" width="600" height="300" /></a>
+
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-3m120-2.png"><img class="size-full wp-image-1683 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-3m120-2.png" alt="3g-goi-3m120-2" width="690" height="94" /></a>
+<h2 style="text-align: justify;">Đăng ký gói 3G 3M120 của Mobifone</h2>
+<p style="text-align: justify;">Soạn tin nhắn: <strong><span style="color: #ff0000;">DK1</span> <span style="color: #0000ff;">3M120</span></strong> gửi <span style="color: #ff0000;"><strong>7089</strong></span></p>
+<p style="text-align: justify;">– <strong>Cước thuê bao</strong>: 360.000đ/90 ngày</p>
+<p style="text-align: justify;">– <strong>Dung lượng miễn phí</strong>: Không giới hạn</p>
+<p style="text-align: justify;">– <strong>Dung lượng với tốc độ tối đa</strong>: 1,95GB/30 ngày</p>
+<p style="text-align: justify;">– <strong>Số chu kỳ (30 ngày) được cộng dung lượng</strong>: 03</p>
+<p style="text-align: justify;">– <strong>Tốc độ tối đa</strong>: 7,2 Mbps</p>
+<p style="text-align: justify;">Nếu so với <a href="http://dangky3g.net/dang-ky-3g-goi-m120-mobifone/">gói cước M120 Mobifone</a> thông thường, bạn đã được cộng thêm 0,45GB lưu lượng mỗi tháng với chi phí không đổi.</p>
+<p style="text-align: justify;"><strong><em>Gói cước 3M120 của Mobifone</em></strong> đưa ra giúp tăng thêm giải pháp cho những thuê bao có nhu cầu sử dụng 3G nhiều và lâu dài, góp 1 phần vào việc tiết kiệm chi phí cho chủ thuê bao.</p>
+<p style="text-align: justify;"><strong>Ghi chú</strong>: Sau khi <a href="http://dangky3g.net/dang-ky-3g-goi-m120-mobifone/">đăng ký 3G Mobifone</a> thành công, bạn cần tắt tất cả ứng dụng Internet hoặc khởi động lại máy để sử dụng dịch vụ và tính cước theo gói cước đã đăng ký.</p>
