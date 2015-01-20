@@ -1,0 +1,13 @@
+<p style="text-align: justify;">Mobifone vừa cung cấp <strong><a title="gói 3g 12m120 mobifone" href="http://dangky3g.net/dang-ky-3g-mobifone-goi-12m120/" target="_blank">gói cước 3G 12M120 Mobifone</a></strong> với thời hạn sử dụng và dung lượng tối đa tăng hơn gấp nhiều lần so với gói M120 thông thường. Cụ thể khi <em><strong>đăng ký 3G Mobifone gói 12M120</strong></em> bằng cách soạn SMS: <strong><span style="color: #ff0000;">DK1</span> <span style="color: #0000ff;">12M120</span></strong> gửi <span style="color: #ff0000;"><strong>7089</strong></span>, các bạn sẽ được sử dụng mobile internet với lưu lượng lên tới 3GB/tháng, duy trì liên tục trong 12 tháng với tổng chi phí là 1.440.000đ/12 tháng.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-12m120.jpg"><img class="size-full wp-image-1693 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-12m120.jpg" alt="3g-goi-12m120" width="600" height="300" /></a>
+
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-12m120-2.png"><img class="size-full wp-image-1694 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-12m120-2.png" alt="3g-goi-12m120-2" width="690" height="92" /></a>
+<h2 style="text-align: justify;">Đăng ký 3G Mobifone gói 12M120</h2>
+<p style="text-align: justify;">Soạn tin nhắn: <strong><span style="color: #ff0000;">DK1</span> <span style="color: #0000ff;">12M120</span></strong> gửi <span style="color: #ff0000;"><strong>7089</strong></span></p>
+<p style="text-align: justify;">– <strong>Cước thuê bao</strong>: 1.440.000đ/360 ngày</p>
+<p style="text-align: justify;">– <strong>Dung lượng miễn phí</strong>: Không giới hạn</p>
+<p style="text-align: justify;">– <strong>Dung lượng với tốc độ tối đa</strong>: 3GB/30 ngày</p>
+<p style="text-align: justify;">– <strong>Số chu kỳ (30 ngày) được cộng dung lượng</strong>: 12</p>
+<p style="text-align: justify;">– <strong>Tốc độ tối đa</strong>: 7,2 Mbps</p>
+<p style="text-align: justify;">Bạn sẽ có thêm 1,5GB lưu lượng tốc độ cao, tức là gấp đôi so với <a href="http://dangky3g.net/dang-ky-3g-goi-m120-mobifone/">đăng ký gói M120</a> thông thường mà chi phí vẫn giữ nguyên.</p>
+<p style="text-align: justify;">Ghi chú: Sau khi <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">đăng ký 3G Mobifone trọn gói</a> thành công, bạn cần tắt tất cả ứng dụng Internet hoặc khởi động lại máy để sử dụng dịch vụ và tính cước theo gói cước đã đăng ký.</p>
