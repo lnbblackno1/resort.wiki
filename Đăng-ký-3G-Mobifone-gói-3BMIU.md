@@ -1,0 +1,13 @@
+<p style="text-align: justify;"><strong><a title="dang ky 3g mobi goi 3bmiu" href="http://dangky3g.net/dang-ky-3g-mobifone-goi-3bmiu/" target="_blank">Gói cước 3BMIU của Mobifone</a></strong> vừa được cung cấp với những ưu đãi cực lớn về lưu lượng tốc độ cao và thời gian sử dụng. Các chủ thuê bao chỉ cần soạn tin nhắn: <strong><span style="color: #ff0000;">DK1</span> <span style="color: #0000ff;">3BMIU</span></strong> gửi <span style="color: #ff0000;"><strong>7089</strong></span> để <strong><em>đăng ký 3G Mobifone gói 3BMIU</em></strong>, khi đăng ký thành công chủ thuê bao sẽ có ngay 3,9GB dung lượng tốc độ cao sử dụng trong tháng, liên tục trong 3 tháng với chi phí như <a href="http://dangky3g.net/dang-ky-3g-goi-bmiu-cua-mobifone/">gói BMIU Mobifone</a> thông thường.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-3bmiu.jpg"><img class="size-full wp-image-1698 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-3bmiu.jpg" alt="3g-goi-3bmiu" width="600" height="300" /></a>
+
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-3bmiu-2.png"><img class="size-full wp-image-1699 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/3g-goi-3bmiu-2.png" alt="3g-goi-3bmiu-2" width="688" height="94" /></a>
+<h2 style="text-align: justify;">Đăng ký 3G Mobifone gói 3BMIU</h2>
+<p style="text-align: justify;"><strong>Soạn tin nhắn</strong>: <strong><span style="color: #ff0000;">DK1</span> <span style="color: #0000ff;">3BMIU</span></strong> gửi <span style="color: #ff0000;"><strong>7089</strong></span></p>
+<p style="text-align: justify;">– <strong>Cước thuê bao</strong>: 600.000đ/90 ngày</p>
+<p style="text-align: justify;">– <strong>Dung lượng miễn phí</strong>: Không giới hạn</p>
+<p style="text-align: justify;">– <strong>Dung lượng với tốc độ tối đa</strong>: 3,9GB/30 ngày</p>
+<p style="text-align: justify;">– <strong>Số chu kỳ (30 ngày) được cộng dung lượng</strong>: 3</p>
+<p style="text-align: justify;">– <strong>Tốc độ tối đa</strong>: 7,2 Mbps</p>
+<p style="text-align: justify;">Bạn sẽ có thêm 0,9GB lưu lượng tốc độ cao so với đăng ký gói BMIU thông thường mà chi phí vẫn giữ nguyên.</p>
+<p style="text-align: justify;"><strong>Ghi chú:</strong> Sau khi <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">đăng ký 3G trọn gói</a> thành công, bạn cần tắt tất cả ứng dụng Internet hoặc khởi động lại máy để sử dụng dịch vụ và tính cước theo gói cước đã đăng ký.</p>
