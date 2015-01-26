@@ -1,0 +1,11 @@
+<p style="text-align: justify;"><strong><a title="dang ky m10 vinaphone" href="http://dangky3g.net/dang-ky-3g-goi-m10-cho-vinaphone/" target="_blank">Gói 3G M10 của Vinaphone</a></strong> cung cấp cho các số thuê bao có nhu cầu sử dụng Mobile internet không thường xuyên, với những mục đích đơn giản như đọc báo, lướt web chỉ với <strong><em>10.000/tháng</em></strong>.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/goi-m10-vina.jpg"><img class="size-full wp-image-1441 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/goi-m10-vina.jpg" alt="goi-m10-vina" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Cách đăng ký 3G gói M10 Vinaphone với 10k/tháng</h2>
+<p style="text-align: justify;"><strong>Soạn SMS</strong>: <span style="color: #ff0000;"><strong>DK M10</strong></span> gửi <span style="color: #ff0000;"><strong>888</strong></span></p>
+<p style="text-align: justify;"><strong>Giá cước:</strong> 10.000 đ/tháng.</p>
+<p style="text-align: justify;"><strong>Lưu lượng được sử dụng:</strong> 50MB.</p>
+<p style="text-align: justify;"><strong>Phí lưu lượng vượt gói:</strong> 0.5đ/KB.</p>
+<p style="text-align: justify;">Như vậy chỉ mất <strong><em>10.000đ/tháng</em></strong>, thuê bao khi <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-vinaphone/">đăng ký 3G Vinaphone</a> gói M10 sẽ được sử dụng 50MB dung lượng miễn phí tốc độ cao, với số dung lượng này bạn có thể thoải mái check in, lướt web, đọc báo mà không còn lo lắng quá nhiều về chi phí phải trả.</p>
+<p style="text-align: justify;"><strong>Để hủy gói cước các bạn soạn tin nhắn:</strong></p>
+<p style="text-align: justify;"><span style="color: #ff0000;"><strong>HUY M10</strong></span> gửi <span style="color: #ff0000;"><strong>888</strong></span></p>
+<p style="text-align: justify;">Chi phí phát sinh sau khi hết dung lượng là 0.5đ/KB, nếu bạn muốn sử dụng nhiều hơn, có thể tham khảo cách <a href="http://dangky3g.net/cach-dang-ky-3g-goi-max-vinaphone/">đăng ký 3G gói Max của Vinaphone</a> để được sử dụng 3G tối đa không giới hạn dung lượng nhé!!!</p>
