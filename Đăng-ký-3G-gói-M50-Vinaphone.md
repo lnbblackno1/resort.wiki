@@ -1,0 +1,10 @@
+<p style="text-align: justify;">Đối với các thuê bao có nhu cầu sử dụng internet trung bình thì việc đăng ký các gói 3G không giới hạn như <a href="http://dangky3g.net/cach-dang-ky-3g-goi-max-vinaphone/">gói Max của Vinaphone</a> là không cần thiết, vì vậy việc <strong><a title="dang ky m50 vina" href="http://dangky3g.net/dang-ky-3g-goi-m50-vinaphone/" target="_blank">đăng ký 3G gói M50 Vinaphone</a></strong> là một giải pháp không thể phù hợp hơn với <strong><em>50.000đ/tháng</em></strong> là có ngay 500MB lưu lượng sử dụng.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/goi-m50-vina.jpg"><img class="size-full wp-image-1451 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/goi-m50-vina.jpg" alt="goi-m50-vina" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Đăng ký 3G gói M50 của Vinaphone bằng SMS</h2>
+<p style="text-align: justify;"><strong>Soạn tin nhắn:</strong> <span style="color: #ff0000;"><strong>DK M50</strong></span> gửi <span style="color: #ff0000;"><strong>888</strong></span></p>
+<p style="text-align: justify;"><strong>Giá cước:</strong> 50.000đ/tháng.</p>
+<p style="text-align: justify;"><strong>Lưu lượng:</strong> 500MB</p>
+<p style="text-align: justify;"><strong>Phí vượt cước:</strong> 0.5đ/KB.</p>
+<p style="text-align: justify;"><strong>Đối tượng sử dụng dịch vụ:</strong> Tất cả các thuê bao trả trước và trả sau của Vinaphone sử dụng điện thoại hỗ trợ truy cập Internet có thể đăng ký 3G.</p>
+<p style="text-align: justify;">Chi tiết dịch vụ: Khi đăng ký 3g gói cước M50 khách hàng sẽ được truy cập internet tốc độ cao trong giới hạn 500 Mbps/ Tháng. Nếu sử dụng vượt quá dung lượng cho phép thì khách hàng vẫn có thể sử dụng tiếp dịch vụ <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-vinaphone/">3G của Vinaphone</a> nhưng chi phí vượt là  0.5đ/Kb</p>
+<p style="text-align: justify;">Chúc các bạn đăng ký thành công và sử dụng 3G một cách hợp lý.</p>
