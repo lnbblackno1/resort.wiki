@@ -1,0 +1,9 @@
+<p style="text-align: justify;"><strong><a title="3g m25 vinaphone" href="http://dangky3g.net/dang-ky-3g-goi-m25-cua-vinaphone/" target="_blank">Gói 3G M25 Vinaphone</a></strong> được đưa ra nhằm giúp những thuê bao có nhu cầu sử dụng internet ở mức trung bình nhưng lại không muốn <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-vinaphone/">đăng ký 3G Vinaphone</a> trọn gói để tránh lãng phí. <em><strong>Chỉ với 25.000/tháng</strong></em> chủ thuê bao có thể sử dụng 3G với dung lượng 150MB, thoải mái lướt web, check mail và xem tin tức online.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/goi-m25-vina.jpg"><img class="size-full wp-image-1446 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/goi-m25-vina.jpg" alt="goi-m25-vina" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Cách đăng ký 3G Vinaphone gói M25 với 25.000đ/tháng</h2>
+<p style="text-align: justify;"><strong>Soạn SMS:</strong> <span style="color: #ff0000;"><strong>DK M25</strong></span> gửi <span style="color: #ff0000;"><strong>888</strong></span>.</p>
+<p style="text-align: justify;"><strong>Giá cước :</strong> 25.000đ/tháng.</p>
+<p style="text-align: justify;"><strong>Dung lương:</strong> 150MB.</p>
+<p style="text-align: justify;"><strong>Cước vượt gói:</strong> 0.5đ/MB.</p>
+<p style="text-align: justify;">Như vậy với 25.000đ cho việc <em><strong>đăng ký gói cước M25 Vinaphone</strong></em> bạn sẽ dược miễn phí 150Mb dung lượng sử dụng. Tuy nhiên sau khi sử dụng hết dung lượng này vẫn được sử dụng tiếp 3g với cước phí vượt là 0.5đ/KB.</p>
+<p style="text-align: justify;">Tìm hiểu thêm: <a href="http://dangky3g.net/dang-ky-3g-vinaphone-goi-maxs-danh-cho-sinh-vien/">Gói 3G Max dành cho sinh viên</a>.</p>
