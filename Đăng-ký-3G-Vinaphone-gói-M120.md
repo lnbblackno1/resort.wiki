@@ -1,0 +1,10 @@
+<p style="text-align: justify;"><strong><a title="m120 vinaphone" href="http://dangky3g.net/dang-ky-3g-vinaphone-goi-m120/" target="_blank">Gói cước 3G Vinaphone M120</a></strong> là dịch vụ Internet trên mobile giúp chủ thuê bao có thể thoải mái truy cập mạng với giá cước ưu đãi. Khi <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-vinaphone/">đăng ký 3G Vinaphone</a> gói M120 quý khách sẽ được thoải mái sử dụng mạng 3G với dung lượng lên tới <strong><em>1,5GB chỉ với 120.000đ/tháng</em></strong>.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/goi-m120-vina.jpg"><img class="size-full wp-image-1502 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/goi-m120-vina.jpg" alt="goi-m120-vina" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Cách đăng ký gói M120 của Vinaphone với 120.000đ/tháng</h2>
+<p style="text-align: justify;"><strong>Soạn tin nhắn:</strong> <strong><span style="color: #ff0000;">DK</span> <span style="color: #0000ff;">M120</span></strong> gửi <span style="color: #ff0000;"><strong>888</strong></span></p>
+<p style="text-align: justify;"><strong>Giá cước:</strong> 120.000đ/tháng</p>
+<p style="text-align: justify;"><strong>Lưu lượng:</strong> 1,5GB</p>
+<p style="text-align: justify;"><strong>Phí vượt cước:</strong> 0,5đ/kb.</p>
+<p style="text-align: justify;"><strong>Đối tượng sử dụng dịch vụ:</strong> Tất cả các thuê bao trả trước và trả sau của Vinaphone sử dụng điện thoại hỗ trợ truy cập Internet có thể đăng ký 3G.</p>
+<p style="text-align: justify;"><strong>Chi tiết dịch vụ:</strong> Khi <strong><em>đăng ký 3g gói M120 của Vinaphone</em></strong> khách hàng sẽ được truy cập internet tốc độ cao trong giới hạn 1500 Mbps/ Tháng. Nếu sử dụng vượt quá dung lượng cho phép thì khách hàng vẫn có thể sử dụng tiếp dịch vụ 3G của Vinaphone nhưng chi phí vượt là  0.5đ/Kb.</p>
+<p style="text-align: justify;">Nếu muốn sử dụng tẹt ga bạn có thể <a href="http://dangky3g.net/cach-dang-ky-3g-goi-max-vinaphone/">đăng ký gói Max Vinaphone</a> để có thể sử dụng 3G với lưu lượng không giới hạn nhé!!</p>
