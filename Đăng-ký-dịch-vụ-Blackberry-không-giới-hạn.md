@@ -1,0 +1,12 @@
+<p style="text-align: justify;"><strong><a title="bbmu vinaphone" href="http://dangky3g.net/dang-ky-dich-vu-blackberry-khong-gioi-han/" target="_blank">Gói cước Blackberry không giới hạn</a></strong> là dịch vụ Vinaphone cung cấp cho các thuê bao Vinaphone sử dụng máy Blackberry có hỗ trợ GPRS/EDGE/<a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-vinaphone/">3G Vinaphone</a>, gói Blackberry Full Bis giúp các thuê bao được sử dụng các ứng dụng Email, SN, kho ứng dụng, Blackberry Messenger, Internet và IM không giới hạn lưu lượng chỉ với 40.000đ/tháng.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/goi-bbmu-vina.jpg"><img class="size-full wp-image-1511 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/goi-bbmu-vina.jpg" alt="goi-bbmu-vina" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Cách đăng ký gói Blackberry BBMU</h2>
+<p style="text-align: justify;"><strong>Soạn tin nhắn:</strong> <span style="color: #ff0000;"><strong>BBMU <span style="color: #0000ff;">ON</span></strong></span> gửi <span style="color: #ff0000;"><strong>888</strong></span></p>
+<p style="text-align: justify;"><strong>Giá cước:</strong> 40.000đ/tháng</p>
+<p style="text-align: justify;"><strong>Lưu lượng:</strong> 300MB</p>
+<p style="text-align: justify;"><strong>Cước vượt gói:</strong> Miễn phí</p>
+<p style="text-align: justify;"><strong>Gia hạn:</strong> Tự động gia hạn</p>
+<p style="text-align: justify;">Ngoài ra, VinaPhone còn bổ sung tính năng tính cước theo ngày cho gói BBMD, theo đó khách hàng được sử dụng tất cả các ứng dụng hiện có với data miễn phí trong gói là 20MB, cước data vượt gói là 5đ/KB.</p>
+<p style="text-align: justify;">Chỉ cần soạn tin nhắn: <strong><span style="color: #ff0000;">BBMD</span> <span style="color: #0000ff;">ON</span></strong> gửi <span style="color: #ff0000;"><strong>888</strong></span></p>
+<p style="text-align: justify;">Đây được xem là một trong những giải pháp hỗ trợ người dụng Blackberry khi mà các dịch vụ ngoài luồng còn có chi phí khá cao.</p>
+<p style="text-align: justify;">Tìm hiểu thêm: <strong><a href="http://dangky3g.net/dang-ky-3g-vinaphone-goi-maxs-danh-cho-sinh-vien/">Đăng ký gói Maxs cho sinh viên</a></strong>.</p>
