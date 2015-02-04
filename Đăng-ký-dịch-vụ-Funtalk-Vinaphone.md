@@ -1,0 +1,19 @@
+<p style="text-align: justify;"><strong><a title="funtalk vinaphone" href="http://dangky3g.net/dang-ky-dich-vu-funtalk-vinaphone/" target="_blank">Funtalk Vinaphone</a></strong> là dịch vụ cho phép người dùng được nghe những giai điệu có sẵn hoặc tự chọn ngay trong cuộc gọi với người khác bằng cách chọn giai điệu ở các phím từ 1 đến 9.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/funtalk-vinaphone.jpg"><img class="size-full wp-image-1590 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/funtalk-vinaphone.jpg" alt="funtalk-vinaphone" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Cách đăng ký dịch vụ Funtalk Vinaphone</h2>
+<p style="text-align: justify;">+ Soạn: <span style="color: #0000ff;"><strong>DK</strong></span> gửi <span style="color: #ff0000;"><strong>9488</strong></span></p>
+<p style="text-align: justify;">+ Truy cập website: <a href="http://funtalk.vinaphone.com.vn">http://funtalk.vinaphone.com.vn</a> làm theo hướng dẫn hoặc gọi tổng đài 9488.</p>
+<p style="text-align: justify;">Để hủy dịch vụ soạn: <span style="color: #0000ff;"><strong>HUY</strong></span> gửi <span style="color: #ff0000;"><strong>9488</strong></span></p>
+
+<h2 style="text-align: justify;">Mua và tặng các giai điệu FunTalk cho các thuê bao khác</h2>
+<p style="text-align: justify;">- Cách 1: Mua/ Tặng giai điệu qua SMS: Để mua giai điệu mới cho dịch vụ FunTalk, bạn nhắn tin: <strong><span style="color: #ff0000;">MUA</span> <span style="color: #0000ff;">Mãgiaiđiệu</span></strong> gửi <span style="color: #ff0000;"><strong>9488</strong></span></p>
+<p style="text-align: justify;">- Để tặng một giai điệu của dịch vụ FunTalk cho một thuê bao khác, bản nhắn tin: <span style="color: #ff0000;"><strong>TANG</strong></span> <strong><span style="color: #0000ff;">Mãgiaiđiệu</span> <span style="color: #0000ff;">Sodienthoai</span></strong> gửi <span style="color: #ff0000;"><strong>9488</strong></span></p>
+<p style="text-align: justify;">- Cách 2: Mua và tặng giai điệu trực tiếp qua Website Để tìm kiếm các giai điệu bạn sử dụng tin nhắn: <span style="color: #ff0000;"><strong>TK</strong></span> <span style="color: #0000ff;"><strong>Têngiaiđiệu</strong></span> gửi <span style="color: #ff0000;"><strong>9488</strong></span>.</p>
+
+<h2 style="text-align: justify;">Hướng dẫn sử dụng dịch vụ Funtalk</h2>
+<p style="text-align: justify;">Để thiết lập cuộc bạn chỉ cần bấm thêm 948 trước số điện thoại cần gọi. Ví dụ bạn muốn thiết lập cuộc gọi FunTalk tới số <strong>091 xxxxxxx</strong>, bạn bấm phím: <strong>948 + 091 xxxxxxx</strong></p>
+<p style="text-align: justify;">Bạn được mặc định 9 giai điệu tương đương với phím bấm từ 1 đên 9 khi đăng ký sử dụng dịch vụ. Trong quá trình đàm thoại Quý khách bấm phím từ 1 đến 9 để chọn các giai điệu, bấm phím '*' để giảm âm lượng, '#' để tăng âm lượng và phím '0' để tắt/bật âm lượng của giai điệu.</p>
+<p style="text-align: justify;">Để thiết lập hoặc tham khảo các giai điệu khác theo một trong cách sau đây:</p>
+<p style="text-align: justify;">- Cách 1: <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-vinaphone/">Đăng ký 3G Vina</a> và truy cập website của VinaPhone <a href="http://funtalk.vinaphone.com.vn/">http://funtalk.vinaphone.com.vn</a> để nghe thử các giai điệu. Tại website của VinaPhone bạn có thể nghe thử và tham khảo mã số các bản nhạc mà bạn ưa thích. Trong trường hợp bạn muốn tìm kiếm một bản nhạc nào đó, website cung cấp cho bạn chức năng Tìm kiếm theo tên bài hát hoặc các nội dung liên quan.</p>
+<p style="text-align: justify;">- Cách 2: Gọi đến tổng đài 9488 nghe và làm theo hướng dẫn để nghe thử giai điệu.</p>
+<p style="text-align: justify;">Tìm hiểu thêm: <a href="http://dangky3g.net/dang-ky-nhac-cho-ringtunes-cho-vinaphone/">Cách cài nhạc chờ Vinaphone</a></p>
