@@ -1,0 +1,16 @@
+<p style="text-align: justify;"><strong><a title="gói sv10 mobifone" href="http://dangky3g.net/dang-ky-goi-cuoc-khuyen-mai-sv10-danh-cho-sinh-vien/" target="_blank">Gói cước SV10 của Mobifone</a></strong> là gói khuyến mãi dành cho tất cả các thuê bao đang sử dụng gói cước Q-student. Kể từ ngày 01/01/2015 đến 31/03/2015, chỉ cần soạn tin nhắn <span style="color: #0000ff;"><strong>SV10</strong></span> gửi <span style="color: #ff0000;"><strong>789</strong></span> là thuê bao Q-Student có thể đăng ký cho mình <strong><em>gói cước SV10 của Mobifone</em></strong>.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/sv10-mobifone.jpg"><img class="size-full wp-image-1732 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/sv10-mobifone.jpg" alt="sv10-mobifone" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Cách đăng ký gói cước SV10 của Mobifone</h2>
+<p style="text-align: justify;"><strong>Soạn tin nhắn</strong>: <span style="color: #0000ff;"><strong>SV10</strong></span> gửi <span style="color: #ff0000;"><strong>789</strong></span>.</p>
+<p style="text-align: justify;"><strong>Giá cước</strong>: 2.000đ/ ngày.</p>
+<p style="text-align: justify;"><strong>Đăng ký 10 số thuê bao SMS soạn</strong>: <span style="color: #ff0000;"><strong>SV</strong></span> <strong><span style="color: #0000ff;">sdt1</span>,<span style="color: #ff0000;">sdt2</span></strong>… gửi <span style="color: #ff0000;"><strong>789</strong></span>.</p>
+<p style="text-align: justify;"><strong>Để hủy gói cước soạn</strong>: <strong><span style="color: #ff0000;">HUY</span> <span style="color: #0000ff;">SV</span></strong> gửi <span style="color: #ff0000;"><strong>789</strong></span></p>
+<p style="text-align: justify;"><strong>Kiểm tra số phút còn lại soạn</strong>: <strong><span style="color: #ff0000;">KT</span> <span style="color: #0000ff;">SV</span></strong> gửi <span style="color: #ff0000;"><strong>789</strong></span></p>
+<p style="text-align: justify;"><strong>Đổi số điện thoại SMS soạn</strong>: <strong><span style="color: #0000ff;"><span style="color: #ff0000;">THAY</span> SV</span> <span style="color: #ff0000;">sdt-cu</span> <span style="color: #0000ff;">sdt-moi</span></strong> gửi <span style="color: #ff0000;"><strong>789</strong></span>.</p>
+
+<h2 style="text-align: justify;">Thông tin gói cước SV10 Mobifone</h2>
+<p style="text-align: justify;">Thuê bao đang sử dụng <a href="http://dangky3g.net/dang-ky-goi-miu-danh-cho-sim-sinh-vien/">gói sinh viên</a> sẽ có 250 phút gọi nội mạng + 250 sms đến 10 số Mobifone và 250 MB sử dụng <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">3G của Mobifone</a> miến phí.</p>
+<p style="text-align: justify;"><strong>Thời gian sử dụng:</strong>  sử dụng trong vòng 24h kê từ lúc đăng ký gói cước.</p>
+<p style="text-align: justify;">Có thể đăng ký tối đa 5 lần trong 24h và dung lượng không được cộng dồn.</p>
+<p style="text-align: justify;">Chúc các bạn đăng ký thành công với gói cước ưu đãi trên.</p>
+<p style="text-align: justify;"><strong>Tìm hiểu thêm</strong>: <a href="http://dangky3g.net/cach-dang-ky-3g-goi-m10-cua-mobifone/"><strong>Đăng ký 3G gói M10 Mobifone</strong></a>.</p>
