@@ -1,0 +1,24 @@
+<p style="text-align: justify;"><strong><a href="http://taigamemobile24h.net/gunny-mobile/">Gunny Mobi</a></strong> khác với các game bắn súng tọa độ khác ở chỗ bạn không nhất thiết phải đăng ký tài khoản, thay vào đó bạn chỉ cần khởi động <a title="game mobile" href="http://taigamemobile24h.net/" target="_blank">game mobile</a> Gunny, nhấn “<strong>Bắt đầu</strong>”, sau đó tiến hành tạo nhân vật và bắt đầu chơi game, thông tin nhân vật bạn vừa khởi tạo sẽ được gắn chặt với máy.</p>
+<p style="text-align: justify;"><a href="http://taigamemobile24h.net/wp-content/uploads/2015/03/dong-bo-gunny-mobi.png"><img class="aligncenter wp-image-8898 size-medium" src="http://taigamemobile24h.net/wp-content/uploads/2015/03/dong-bo-gunny-mobi-300x169.png" alt="dong-bo-gunny-mobi" width="300" height="169" /></a></p>
+<p style="text-align: justify;">Điều này giúp người chơi tiết kiệm thời gian cũng như quá trình tìm hiểu, tuy nhiên nếu như vì lý do khách quan mà bạn phải cài lại máy hay chuyển đổi thiết bị thì thông tin tài khoản của bạn có thể bị mất. Để giải quyết thì Gunny Mobi đã đưa cho bạn giải pháp là <strong><a title="đồng bộ tài khoản gunny mobi" href="http://taigamemobile24h.net/huong-dan-dang-ky-va-dong-bo-tai-khoan-gunny-mobi/" target="_blank">đồng bộ tài khoản Gunny Mobi</a></strong> với tài khoản khác như <strong>Zing ID, Google ID và Facebook ID</strong> để có thể khôi phục bất cứ lúc nào.</p>
+
+<h2 style="text-align: justify;">Hướng dẫn đồng bộ tài khoản Gunny Mobi</h2>
+<p style="text-align: justify;"><strong>Bước 1:</strong></p>
+<p style="text-align: justify;">Đầu tiên, bạn khởi động game Gunny Mobi, tiến hành tạo nhân vật và chơi đến level 10.</p>
+<p style="text-align: justify;"><a href="http://taigamemobile24h.net/wp-content/uploads/2015/03/dong-bo-gunny-mobi-2.png"><img class="aligncenter wp-image-8899 size-medium" src="http://taigamemobile24h.net/wp-content/uploads/2015/03/dong-bo-gunny-mobi-2-300x169.png" alt="dong-bo-gunny-mobi-2" width="300" height="169" /></a></p>
+<p style="text-align: justify;"><strong>Bước 2:</strong></p>
+<p style="text-align: justify;">Sau khi đạt được level 10, tại menu góc bên phải màn hình game, bạn chọn mục Khác, sau đó chọn <strong>Thiết lập -&gt; Tài khoản</strong>, để  trở lại màn hình đăng nhập game.</p>
+<p style="text-align: justify;"><a href="http://taigamemobile24h.net/wp-content/uploads/2015/03/dong-bo-gunny-mobi-3.png"><img class="aligncenter wp-image-8900 size-medium" src="http://taigamemobile24h.net/wp-content/uploads/2015/03/dong-bo-gunny-mobi-3-300x92.png" alt="dong-bo-gunny-mobi-3" width="300" height="92" /></a></p>
+<p style="text-align: justify;"><strong>Bước 3:</strong></p>
+<p style="text-align: justify;">Tại màn hình khởi động game, bạn nhấp chọn 1 trong 3 biểu tượng <strong>Zing, Google và Facebook</strong>. Ở đây chúng ta sẽ chọn cách liên kết với tài khoản Zing để làm ví dụ nhé.</p>
+<p style="text-align: justify;"><a href="http://taigamemobile24h.net/wp-content/uploads/2015/03/dong-bo-gunny-mobi-4.jpg"><img class="aligncenter wp-image-8901 size-medium" src="http://taigamemobile24h.net/wp-content/uploads/2015/03/dong-bo-gunny-mobi-4-300x100.jpg" alt="dong-bo-gunny-mobi-4" width="300" height="100" /></a></p>
+<p style="text-align: justify;">Hệ thống sẽ hiện cửa sổ đăng nhập thông tin tài khoản Zing. Bạn tiến hành đăng nhập tài khoản Zing để liên kế thông tin nhân vật vừa khởi tạo với tài khoản Zing của bạn.</p>
+<p style="text-align: justify;"><a href="http://taigamemobile24h.net/wp-content/uploads/2015/03/dong-bo-gunny-mobi-5.jpg"><img class="aligncenter wp-image-8902 size-medium" src="http://taigamemobile24h.net/wp-content/uploads/2015/03/dong-bo-gunny-mobi-5-300x118.jpg" alt="dong-bo-gunny-mobi-5" width="300" height="118" /></a></p>
+<p style="text-align: justify;">Như vậy, sau khi bạn đổi thiết bị hoặc cài lại game thì bạn chỉ cần đăng nhập game Gunny Mobi  thông qua tài khoản Zing là bạn đã có thể tiếp tục hành trình với nhân vật cũ.</p>
+<p style="text-align: justify;"><strong>Lưu ý:</strong></p>
+
+<ul>
+	<li style="text-align: justify;">Nếu chưa sở hữu tài khoản Zing,  bạn có thể nhấn Đăng ký tài khoản ở cửa sổ đăng nhập tài khoản Zing. Sau đó  điền đầy đủ thông tin yêu cầu và bấm Hoàn tất, thế là bạn đã sở hữu một tài khoản Zing để chơi Gunny Mobi rồi.</li>
+	<li style="text-align: justify;">Nếu không muốn dùng tài khoản Zing, bạn cũng có thể liên kết nhân vật với 1 trong 2 loại tài khoản còn lại là Facebook và Google, chỉ cần thực hiện tương tự các bước trên mà thôi.</li>
+</ul>
+<p style="text-align: justify;">Nhanh tay <strong>tải game Gunny Mobile</strong> tại link : <a href="http://taigamemobile24h.net/gunny-mobile/">http://taigamemobile24h.net/gunny-mobile/</a> và có những giây phút giải trí vui vẻ nhé!!!</p>
