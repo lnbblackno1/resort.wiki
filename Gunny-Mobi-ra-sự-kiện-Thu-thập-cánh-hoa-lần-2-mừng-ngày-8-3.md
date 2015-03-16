@@ -1,0 +1,10 @@
+<p style="text-align: justify;"><strong>Hòa mình cùng ngày quốc tế phụ nữ 8/3, <a title="sự kiện thu thập cánh hoa gunny mobi" href="http://taigamemobile24h.net/gunny-mobi-ra-su-kien-thu-thap-canh-hoa-lan-2-mung-ngay-83/" target="_blank">Sự kiện Thu thập cánh hoa</a> được Gunny Mobi được đưa ra nhằm tạo cho game thủ một event hấp dẫ với nhiều phần quà hấp dẫn.</strong></p>
+<p style="text-align: justify;"><a href="http://taigamemobile24h.net/wp-content/uploads/2015/03/thu-thap-hoa-gunny-mobi.jpg"><img class="aligncenter wp-image-8930 size-medium" src="http://taigamemobile24h.net/wp-content/uploads/2015/03/thu-thap-hoa-gunny-mobi-300x123.jpg" alt="thu-thap-hoa-gunny-mobi" width="300" height="123" /></a></p>
+<p style="text-align: justify;">Trong thời gian hoạt động, Người chơi <strong><a href="http://taigamemobile24h.net/gunny-mobile/">Gunny Mobi</a></strong> thu thập đủ lượng Cánh Hoa màu đỏ nhất định, lập tức đổi được những phần quà hấp dẫn.</p>
+<p style="text-align: justify;"><a href="http://taigamemobile24h.net/wp-content/uploads/2015/03/thu-thap-hoa-gunny-mobi-2.jpg"><img class="aligncenter wp-image-8931 size-full" src="http://taigamemobile24h.net/wp-content/uploads/2015/03/thu-thap-hoa-gunny-mobi-2.jpg" alt="thu-thap-hoa-gunny-mobi-2" width="548" height="1723" /></a></p>
+<p style="text-align: justify;"><strong>Thời gian tổ chức</strong></p>
+<p style="text-align: justify;">Bắt đầu: 00:00 ngày 01/03/2015</p>
+<p style="text-align: justify;">Kết thúc: 23:59 ngày 14/03/2015</p>
+<p style="text-align: justify;"><strong>Lưu ý       </strong></p>
+<p style="text-align: justify;">Sự kiện áp dụng cho toàn bộ máy chủ trừ máy chủ Gà Lửa.</p>
+<p style="text-align: justify;">Còn chờ đợi gì nữa không tải <a title="game mobile" href="http://taigamemobile24h.net" target="_blank">game mobile</a> online Gunny và trải nghiệm thôi nào!!!</p>
