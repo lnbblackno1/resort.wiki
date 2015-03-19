@@ -1,0 +1,9 @@
+<p style="text-align: justify;"><strong>3MIU Mobifone</strong> là  <a href="http://dangky3g.net/diem-mat-cac-goi-3g-chu-ky-3-thang-cua-mobifone/">gói cước 3G chu kì 3 tháng của Mobifone</a> nhằm phục vụ cho thuê bao có nhu cầu sử dụng 3G nhiều và liên tục.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/huy-goi-3miu-mobifone.jpg"><img class="size-full wp-image-1783 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/huy-goi-3miu-mobifone.jpg" alt="huy-goi-3miu-mobifone" width="600" height="300" /></a>
+<p style="text-align: justify;">Tuy nhiên vì một lý do khách quan nào đó bạn không tiếp tục sử dụng gói 3Miu Mobifone nữa, hoặc chuyển qua dùng gói cước 3G Mobifone khác thì hãy áp dụng <strong><a title="hủy gói 3miu mobifone" href="http://dangky3g.net/huong-dan-cach-huy-goi-3miu-cua-mobifone/" target="_blank">cách hủy gói 3MIU Mobifone</a></strong> dưới đây.</p>
+
+<h2 style="text-align: justify;">Cách hủy gói 3MIU Mobifone</h2>
+<p style="text-align: justify;"><strong>Soạn tin nhắn</strong>: <strong><span style="color: #ff0000;">HUY</span> <span style="color: #0000ff;">3MIU</span></strong> gửi <span style="color: #ff0000;"><strong>999</strong></span></p>
+<p style="text-align: justify;">Để <a href="http://dangky3g.net/dang-ky-3g-mobifone-goi-3miu/">đăng ký gói 3MIU Mobifone</a> các bạn chỉ cần soạn tin nhắn: <span style="color: #ff0000;"><strong>MPS1</strong></span> <span style="color: #0000ff;"><strong>3MIU</strong></span> gửi <span style="color: #ff0000;"><strong>9084</strong></span></p>
+<p style="text-align: justify;">Tìm hiểu thêm: <a href="http://dangky3g.net/cach-dang-ky-3g-goi-m10-cua-mobifone/">Đăng ký gói M10 Mobifone</a>.</p>
+<p style="text-align: justify;">Chúc các bạn hủy gói cước thành công!!!</p>
