@@ -1,0 +1,9 @@
+<p style="text-align: justify;">Một trong những gói 3G chu kỳ dài của Mobifone được ưa chuộng là <a href="http://dangky3g.net/dang-ky-3g-mobifone-goi-6miu/">gói 3G 6MIU Mobifone</a> bởi mức giá tương đương và hàng loạt các ưu đãi về dung lượng tối đa đem lại lợi ích cho người dùng.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/huy-goi-6miu-mobifone.jpg"><img class="size-full wp-image-1789 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/huy-goi-6miu-mobifone.jpg" alt="huy-goi-6miu-mobifone" width="600" height="301" /></a>
+<p style="text-align: justify;">Nếu bạn không muốn tiếp tục duy trì <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">gói 3G Mobifone</a> này hoặc chuyển gói cước sử dụng, hãy tham khảo <strong><a title="hủy gói 6miu mobifone" href="http://dangky3g.net/huong-dan-cach-huy-3g-mobifone-goi-6miu/" target="_blank">cách hủy gói 6MIU Mobifone</a></strong> dưới đây.</p>
+
+<h2 style="text-align: justify;">Cách hủy gói 6MIU Mobifone</h2>
+<p style="text-align: justify;"><strong>Soạn tin nhắn</strong>: <strong><span style="color: #ff0000;">HUY</span> <span style="color: #0000ff;">6MIU</span></strong> gửi <span style="color: #ff0000;"><strong>999</strong></span></p>
+<p style="text-align: justify;">Một chút thông tin về <strong><em>gói 6MIU Mobifone</em></strong>, <strong>đăng ký soạn</strong>: <strong><span style="color: #ff0000;">MPS1</span> <span style="color: #0000ff;">6MIU</span></strong> gửi <span style="color: #ff0000;"><strong>9084</strong></span>; <strong>giá cước</strong>: 420.000đ/6 tháng; <strong>dung lượng tối đa</strong>: 960MB/tháng.</p>
+<p style="text-align: justify;">Bạn cũng có thể tham khảo <a href="http://dangky3g.net/dang-ky-3g-goi-3m120-mobifone/">gói 3M120 của Mobifone</a>, đây cũng là một gói cước chu kì dài của Mobifone với ưu đãi vượt trội.</p>
+<p style="text-align: justify;">Chúc các bạn hủy gói cước thành công!!!</p>
