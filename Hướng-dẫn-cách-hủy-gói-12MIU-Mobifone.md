@@ -1,0 +1,9 @@
+<p style="text-align: justify;"><a href="http://dangky3g.net/dang-ky-3g-mobifone-goi-12miu/">Gói cước 12MIU Mobifone</a> là gói 3G chu kì dài nhất, ưu đãi dung lượng tối đa nhiều nhất trong các gói MIU của Mobifone với thời gian kéo dài lên tới 12 tháng và dung lương tối đa lên tới 1,2GB/tháng.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/huy-goi-12miu-mobifone.jpg"><img class="size-full wp-image-1793 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/huy-goi-12miu-mobifone.jpg" alt="huy-goi-12miu-mobifone" width="600" height="300" /></a>
+<p style="text-align: justify;">Sau khi dùng hết chu kì, nếu cảm thấy mình không đủ tài chính hay không muốn tiếp tục sử dụng gói cước này, bạn hãy tham khảo <strong><a title="cách hủy gói 12miu mobifone" href="http://dangky3g.net/huong-dan-cach-huy-goi-12miu-mobifone/" target="_blank">cách hủy gói 12MIU Mobifone</a></strong> dưới đây để tránh gói cước tự động gia hạn nhé.</p>
+
+<h2 style="text-align: justify;">Cách hủy gói 12MIU Mobifone</h2>
+<p style="text-align: justify;"><strong>Soạn tin nhắn</strong>: <strong><span style="color: #ff0000;">HUY</span> <span style="color: #0000ff;">12MIU</span></strong> gửi <span style="color: #ff0000;"><strong>999</strong></span></p>
+<p style="text-align: justify;">Một chút thông tin về <strong><em>gói 12MIU Mobifone</em></strong>, <strong>đăng ký soạn</strong>: <strong><span style="color: #ff0000;">MPS1</span> <span style="color: #0000ff;">12MIU</span></strong> gửi <span style="color: #ff0000;"><strong>9084</strong></span>; <strong>giá cước</strong>: 840.000đ/12 tháng; <strong>dung lượng tối đa</strong>: 1,2GB/tháng.</p>
+<p style="text-align: justify;">Tìm hiểu thêm: <a href="http://dangky3g.net/dang-ky-3g-goi-m25-cua-mobifone/">Đăng ký 3G gói M25 Mobifone</a>.</p>
+<p style="text-align: justify;">Chúc các bạn hủy gói cước thành công!!!</p>
