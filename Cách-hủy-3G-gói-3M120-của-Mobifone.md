@@ -1,0 +1,9 @@
+<p style="text-align: justify;">Tương tự như <a href="http://dangky3g.net/dang-ky-3g-mobifone-goi-3miu/">gói cước 3MIU</a>, Mobifone tung ra gói 3M120 nhằm đáp ứng nhu cầu sử dụng 3G thời gian dài cho các thuê bao sử dụng gói 3G M120 của Mobifone trước đây.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/huy-goi-3m120-mobifone.jpg"><img class="size-full wp-image-1801 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/huy-goi-3m120-mobifone.jpg" alt="huy-goi-3m120-mobifone" width="600" height="300" /></a>
+<p style="text-align: justify;">Dưới đây là <strong><a title="cách hủy 3g gói 3m120" href="http://dangky3g.net/cach-huy-3g-goi-3m120-cua-mobifone/" target="_blank">cách hủy 3G gói 3M120</a></strong> của Mobifone nếu bạn không thể tiếp tục duy trì hay chuyển đổi sang gói cước khác.</p>
+
+<h2 style="text-align: justify;">Cách hủy 3G gói 3M120 Mobifone</h2>
+<p style="text-align: justify;"><strong>Soạn tin nhắn</strong>: <strong><span style="color: #ff0000;">HUY</span> <span style="color: #0000ff;">3M120</span></strong> gửi <span style="color: #ff0000;"><strong>999</strong></span></p>
+<p style="text-align: justify;">Thông tin <a href="http://dangky3g.net/dang-ky-3g-goi-3m120-mobifone/">gói cước 3M120</a> Mobifone, <strong>đăng ký soạn</strong>: <strong><span style="color: #ff0000;">MPS1</span> <span style="color: #0000ff;">3M120</span></strong> gửi <span style="color: #ff0000;"><strong>9084</strong></span>; <strong>giá cước</strong>: 360.000đ/3 tháng; <strong>dung lượng</strong>; 1,95GB.</p>
+<p style="text-align: justify;"><strong>Tìm hiểu thêm</strong>: <a href="http://dangky3g.net/cach-dang-ky-3g-goi-miu-mobifone/">Cách đăng ký gói MIU</a>.</p>
+<p style="text-align: justify;">Chúc các bạn hủy dịch vụ thành công</p>
