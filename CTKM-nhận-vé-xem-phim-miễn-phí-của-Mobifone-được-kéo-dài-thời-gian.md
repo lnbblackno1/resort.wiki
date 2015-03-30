@@ -1,0 +1,12 @@
+<p style="text-align: justify;">Sau khi CTKM “<strong><a title="xem phim thả ga tiet kiem toi da" href="http://dangky3g.net/ctkm-nhan-ve-xem-phim-mien-phi-cua-mobifone-duoc-keo-dai-thoi-gian/" target="_blank">Xem phim thả ga, tiết kiệm tối đa</a></strong>” năm 2014 kết thúc, Mobifone đã tiếp tục tung ra CTKM này cho đến hết tháng 3/2015, cụ thể các thuê bao nhận được tin nhắn của chương trình chỉ cần tích lũy đủ số cước phát sinh sẽ được tặng ngay vé xem phim miễn phí tại CGV Cần Thơ và 10 tỉnh Tây Nam bộ.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/01/xem-phim-tha-ga-mobifone.jpg"><img class="size-full wp-image-1815 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/01/xem-phim-tha-ga-mobifone.jpg" alt="xem-phim-tha-ga-mobifone" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Thông tin CTKM “Xem phim thả ga, tiết kiệm tối đa” của Mobifone</h2>
+<p style="text-align: justify;"><strong>Thời gian khuyến mại</strong>: đến 31/03/2015</p>
+
+<h2 style="text-align: justify;">Các đối tượng hưởng CTKM</h2>
+<ul style="text-align: justify;">
+	<li>Các thuê bao trả trước nhận được tin nhắn thông báo của chương trình.</li>
+	<li>Thuê bao Q- student, Q- Teen co cước phát sinh trong tài khoản chính từ 99.000d sẽ nhận được 01 vé xem phim, Tùy theo mức phát sinh thêm bạn sẽ được nhận vé tiếp theo. Tối đa 3 vé/ thuê bao.</li>
+	<li>Thuê bao trả trước đăng ký mới các gói 3G Mobifone, hoặc nâng cấp sang gói cước khác có mức chênh lệch lớn hơn 50.000đ cũng sẽ nhận được vé miễn phí. Ví dụ bạn đăng ký <a href="http://dangky3g.net/cach-dang-ky-3g-goi-miu-mobifone/">gói MIU Mobifone</a>, hoặc đổi từ gói MIU thành <a href="http://dangky3g.net/dang-ky-3g-mobifone-goi-3miu/">gói 3MIU</a> đều sẽ đạt đủ điều kiện của CTKM.</li>
+</ul>
+<p style="text-align: justify;">Nếu bạn nhận được tin nhắn thông báo về CTKM hãy soạn <strong><span style="color: #ff0000;">MPS1</span> <span style="color: #0000ff;">tên-gói-cước</span></strong> gửi <span style="color: #ff0000;"><strong>9084</strong></span> để đăng ký ngay cho mình một gói cước 3G Mobifone và nhận vé xem phim miễn phí nhé, thông tin về tên gói cước các bạn có thể tham khảo tại link: <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/</a>.</p>
