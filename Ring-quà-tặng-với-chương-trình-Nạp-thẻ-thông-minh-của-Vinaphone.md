@@ -1,0 +1,14 @@
+<p style="text-align: justify;">“<strong><a title="nạp thẻ thông minh vina" href="http://dangky3g.net/ring-qua-tang-voi-chuong-trinh-nap-the-thong-minh-cua-vinaphone/" target="_blank">Nạp thẻ thông minh</a></strong>” là dịch vụ tương tác với khách hàng, cung cấp cho khách hàng kiến thức ở mọi lĩnh vực qua các bản tin trả về và các câu hỏi ngắn từ chương trình.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/03/nap-the-thong-minh-vina.jpg"><img class="size-full wp-image-2136 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/03/nap-the-thong-minh-vina.jpg" alt="nap-the-thong-minh-vina" width="600" height="300" /></a>
+<h2 style="text-align: justify;">Cách đăng ký dịch vụ Nạp thẻ thông minh Vinaphone</h2>
+<h3 style="text-align: justify;">Nhóm may mắn</h3>
+<p style="text-align: justify;"><strong>Soạn tin nhắn</strong>: <strong><span style="color: #ff0000;">DK</span> <span style="color: #0000ff;">MM</span></strong> gửi <span style="color: #ff0000;"><strong>1568</strong></span></p>
+<p style="text-align: justify;"><strong>Giá cước</strong>: 1.000đ/ngày (miễn phí ngày đầu)</p>
+
+<h3 style="text-align: justify;">Nhóm thông minh</h3>
+<p style="text-align: justify;"><strong>Soạn tin nhắn</strong>: <strong><span style="color: #ff0000;">DK</span> <span style="color: #0000ff;">TM</span></strong> gửi <span style="color: #ff0000;"><strong>1568</strong></span></p>
+<p style="text-align: justify;"><strong>Giá cước</strong>: 5.000đ/ngày (miễn phí ngày đầu)</p>
+<p style="text-align: justify;">Qua mỗi câu hỏi khách hàng sẽ được tích lũy điểm số. Điểm số này sẽ dùng để quy đổi ra mã dự thưởng phục vụ cho việc quay thưởng. Chương trình dành tặng quý khách rất nhiều giải thưởng bằng hiện vật và cả tiền mặt.</p>
+<p style="text-align: justify;">Tổng giá trị giải thưởng lên đến gần 600 triệu đồng với các phần thưởng hấp dẫn như: iPad Air 2 Wifi 4G, <a href="http://dangky3g.net/vinaphone-giam-gia-ban-iphone-6-plus-16g/">iPhone 6 Plus 16G</a>,... cùng giải thưởng tiền mặt 99 triệu đồng. Dịch vụ sẽ chính thức được ra mắt khách hàng vào ngày 11/02/2015. Khách hàng có thể <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-vinaphone/">đăng ký</a> tham gia chương trình theo hai nhóm: Nhóm may mắn và nhóm thông minh.</p>
+<p style="text-align: justify;">Khi phát sinh thẻ nạp khách hàng sẽ được cung cấp các câu hỏi thú vị ở các lĩnh vực. Chỉ cần khám phá, tích điểm là quý khách đã có cơ hội nhận thật nhiều phần thưởng <a href="http://dangky3g.net/khuyen-mai/">khuyến mãi</a> giá trị từ chương trình.</p>
+<p style="text-align: justify;">Hàng ngày khách hàng còn nhận được những bản tin nóng hổi ở nhiều lĩnh vực trong và ngoài nước. Nhóm may mắn dành cho thuê bao trả trước trong khi nhóm thông minh dành cho cả hai nhóm trả trước và trả sau.</p>
