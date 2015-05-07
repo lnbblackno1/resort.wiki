@@ -1,0 +1,11 @@
+<p style="text-align: justify;">Ngày <strong>24/03/2015</strong> Mobifone cung cấp kênh thông tin giao thông chuyên sâu trên di động có tên <strong><a title="dịch vụ an toàn giao thông" href="http://dangky3g.net/dang-ky-dich-vu-an-toan-giao-thong-mobifone/" target="_blank">dịch vụ An toàn giao thông</a></strong>. Dịch vụ mang đến nhiều tiện ích như bản đồ, lộ trình an toàn, nhanh chóng, văn bản pháp luật và trải nghiệm thực tế cho người tham gia giao thông.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/03/dich-vu-atgt-mobifone.jpg"><img class="size-medium wp-image-2498 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/03/dich-vu-atgt-mobifone-300x199.jpg" alt="dich-vu-atgt-mobifone" width="300" height="199" /></a>
+<h2 style="text-align: justify;">Đăng ký dịch vụ An toàn giao thông Mobifone</h2>
+<p style="text-align: justify;"><strong>Soạn SMS</strong>: <strong><span style="color: #0000ff;">DK</span></strong> gửi <strong><span style="color: #ff0000;">9055</span></strong></p>
+<p style="text-align: justify;">Truy cập <a href="http://atgt.mobifone.com.vn">http://atgt.mobifone.com.vn</a> thông qua kết nối <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">3G Mobifone</a> hay sóng Wifi.</p>
+<p style="text-align: justify;"><strong>Giá cước</strong>: 2.000đ/ngày</p>
+<p style="text-align: justify;">Với An toàn giao thông, các chuyên mục Bản tin An toàn giao thông và Luật giao thông đường bộ luôn được cập nhật liên tục.</p>
+<p style="text-align: justify;">Chỉ cần bỏ ra vài phút mỗi ngày là bạn có thể tích lũy kiến thức, kinh nghiệm xử lý các tình huống giao thông và tham gia giao thông một cách an toàn nhất</p>
+<p style="text-align: justify;">Tất cả thông tin, hình ảnh, videoclip về giao thông đều được tổng hợp từ các báo điện tử uy tín tại Việt Nam sẽ tạo nền tảng để <strong><em>dịch vụ An toàn giao thông</em></strong> ngày càng gần gũi và hữu dụng với người dân hơn.</p>
+<p style="text-align: justify;">Cùng ngày, Mobifone cũng cho ra mắt <a href="http://dangky3g.net/dang-ky-dich-vu-cong-giai-tri-ket-ban-mfriend-mobifone/">dịch vụ mFriend</a> giúp người dùng có 1 kênh kết bạn online thiết thực.</p>
+<p style="text-align: justify;">Xem chi tiết dịch vụ gọi hỗ trợ khách hàng <em><strong>9090</strong></em>.</p>
