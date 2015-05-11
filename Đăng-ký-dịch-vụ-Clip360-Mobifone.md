@@ -1,0 +1,10 @@
+<p style="text-align: justify;">Nhằm đáp ứng nhu cầu giải trí dịch vụ từ chính điện thoại di động của người dùng, từ 24/03/2015 MobiFone chính thức ra mắt <strong><a title="dịch vụ clip360 mobifone" href="http://dangky3g.net/dang-ky-dich-vu-clip360-mobifone/" target="_blank">dịch vụ Clip360</a></strong> cung cấp những thông tin giải trí trong nước và quốc tế.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/03/clip360-mobifone.jpg"><img class="size-medium wp-image-2502 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/03/clip360-mobifone-300x200.jpg" alt="clip360-mobifone" width="300" height="200" /></a>
+<h2 style="text-align: justify;">Đăng ký dịch vụ Clip360 Mobifone</h2>
+<p style="text-align: justify;"><strong>Soạn SMS</strong>: <strong><span style="color: #ff0000;">DK</span> <span style="color: #0000ff;">C1 </span></strong>gửi<span style="color: #ff0000;"><strong> 9082</strong></span></p>
+<p style="text-align: justify;">Truy cập <a href="http://Clip360.vn">http://Clip360.vn</a>  từ điện thoại di động</p>
+<p style="text-align: justify;"><strong>Giá cước</strong>: 1.000đ/ngày</p>
+<p style="text-align: justify;">Miễn phí cước dịch vụ 7 ngày khi đăng ký lần đầu tiên.</p>
+<p style="text-align: justify;">Chỉ với một chiếc điện thoại di động Smartphone có hỗ trợ kết nối <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">3G của MobiFone</a> là Bạn có thể cập nhật thông tin  âm nhạc, hậu trường sân khấu, điện ảnh, thời trang,  ẩm thực …mỗi ngày.</p>
+<p style="text-align: justify;">Với Clip360 bạn có thể nghe/xem/tải/tặng các <a href="http://dangky3g.net/dang-ky-mobile-tv-mobifone/">Video Clip</a> hay, vui nhộn ghi lại vấn đề nóng bỏng, sự kiện đặc biệt trong ngày hoặc các phim ngắn, video âm nhạc.. cùng với bạn bè, người thân.</p>
+<p style="text-align: justify;">Xem thông tin chi tiết dịch vụ gọi hỗ trợ khách hàng 9090.</p>
