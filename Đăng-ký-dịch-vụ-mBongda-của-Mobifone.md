@@ -1,0 +1,10 @@
+<p style="text-align: justify;">Mobifone vừa cho ra mắt <strong><a title="mbongda mobifone" href="http://dangky3g.net/dang-ky-dich-vu-mbongda-cua-mobifone/" target="_blank">dịch vụ mBongda</a></strong> với mục đích cung cấp các hình ảnh, clip, sự kiện hay các Gameshow hot của bóng đá đầy đủ và sớm nhất, dịch vụ chính thức được sử dụng vào ngày <strong><span style="color: #ff0000;">24/03/2015</span></strong>.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/04/mbongda-mobifone.jpg"><img class="wp-image-2506 size-medium aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/04/mbongda-mobifone-300x142.jpg" alt="mbongda-mobifone" width="300" height="142" /></a>
+<h2 style="text-align: justify;">Đăng ký dịch vụ mBongda Mobifone</h2>
+<p style="text-align: justify;"><strong>Soạn SMS</strong>: <strong><span style="color: #ff0000;">DK</span> <span style="color: #0000ff;">DT</span></strong> gửi <span style="color: #ff0000;"><strong>9085</strong></span></p>
+<p style="text-align: justify;">Truy cập website <a href="http://mBongda.com.vn">http://mBongda.com.vn</a> từ điện thoại di động</p>
+<p style="text-align: justify;"><strong>Giá cước</strong>: 1.000đ/ngày</p>
+<p style="text-align: justify;">Miễn phí 7 ngày khi đăng ký lần đầu.</p>
+<p style="text-align: justify;">Các chuyên mục phong phú xung quanh môn thể thao vua: Tin nhanh bóng đá, 360 độ bóng đá, Thần tượng bóng đá, Bình luận bóng đá, <a href="http://dangky3g.net/dang-ky-thong-tin-soi-keo-bong-da-trong-ngay/">Tư vấn bóng đá</a> cùng các Video Clip thể thao... sẽ được tái hiện đầy đủ trong mBongda.</p>
+<p style="text-align: justify;">Miễn cước <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/">truy cập 3G Mobifone</a> khi đăng ký <strong><em>gói dịch vụ mBongda</em></strong>. Đặc biệt, bạn còn có thể chia sẻ trải nghiệm, thông tin bóng đá thú vị, bất ngờ đến bạn bè, người thân qua tính năng chia sẻ dịch vụ trên website và wapsite dịch vụ.</p>
+<p style="text-align: justify;">Xem thông tin chi tiết dịch vụ gọi 9090.</p>
