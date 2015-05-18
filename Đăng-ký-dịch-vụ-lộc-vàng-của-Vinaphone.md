@@ -1,0 +1,11 @@
+<p style="text-align: justify;"><strong><a title="đăng ký lộc vàng vinaphone" href="http://dangky3g.net/dang-ky-dich-vu-loc-vang-cua-vinaphone/" target="_blank">Lộc vàng Vinaphone</a></strong> là dịch vụ cung cấp nội dung giải trí trên truyền hình của Vinaphone dành cho thuê bao hiện đang rất được ưa chuộng.</p>
+<a href="http://dangky3g.net/wp-content/uploads/2015/04/loc-vang-vinaphone.jpg"><img class="size-medium wp-image-2554 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/04/loc-vang-vinaphone-300x167.jpg" alt="loc-vang-vinaphone" width="300" height="167" /></a>
+<h2 style="text-align: justify;">Cách đăng ký dịch vụ Lộc Vàng Vinaphone</h2>
+<p style="text-align: justify;"><strong>Soạn tin nhắn</strong>: <span style="color: #0000ff;"><strong>DK</strong></span> gửi <span style="color: #ff0000;"><strong>1585</strong></span></p>
+<p style="text-align: justify;"><strong>Giá cước</strong>: 5.000đ/ngày</p>
+<p style="text-align: justify;"><strong>Hủy dịch vụ soạn tin nhắn</strong>: <span style="color: #0000ff;"><strong>HUY</strong></span> gửi <span style="color: #ff0000;"><strong>1585</strong></span></p>
+<p style="text-align: justify;">Các thuê bao VinaPhone khi <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-vinaphone/">đăng ký dịch vụ</a> sẽ được nhận các bản tin nội dung liên quan đến các bộ phim sitcom được phát sóng trên kênh VTV9 của Đài Truyền hình Việt Nam như Tiệm bánh Hoàng tử bé – Kim Chi Cà Pháo, Ông nội tuổi ô mai… đồng thời tham gia trả lời các câu hỏi trắc nghiệm để nhận các mã dự thưởng, tham gia quay thưởng và có cơ hội trúng các giải thưởng lớn của chương trình.</p>
+<p style="text-align: justify;">Thông tin phim được lựa chọn theo lịch phát sóng của đài truyền hình liên quan. Trước khi chuyển tiếp bộ phim khác, dịch vụ sẽ nhắn tin tới toàn bộ các khách hàng đang sử dụng dịch vụ về việc chuyển tiếp nội dung và hướng dẫn cú pháp huỷ dịch vụ nếu khách hàng không muốn nhận các bản tin của bộ phim mới.</p>
+
+<h2 style="text-align: justify;">Đối tượng và điều kiện sử dụng</h2>
+<p style="text-align: justify;"><strong><em>Dịch vụ Lộc Vàng Vinaphone</em></strong> áp dụng cho tất cả các thuê bao trả trước và trả sau đang hoạt động 02 chiều trên mạng <a href="http://dangky3g.net/dich-vu-vinaphone/">VinaPhone</a>.</p>
