@@ -1,0 +1,12 @@
+<p style="text-align: justify;"><em>Bên cạnh những gói cước ưu đãi hấp dẫn như gói <a href="http://dangky3g.net/viettel-khuyen-mai-goi-3g-misv65-nhan-45gb-chi-65-000d-danh-cho-hoc-sinh-sinh-vien/">Misv65</a> hay Mi90, Viettel còn đưa ra những gói cước ưu đãi tin nhắn cực kì hấp dẫn trong đó có gói cước S10.</em></p>
+<p style="text-align: justify;">Cụ thể, <strong><a href="http://dangky3g.net/dang-ky-goi-s10-viettel-nhan-500-sms-chi-voi-10-000d/" target="_blank">gói cước S10 Viettel</a></strong> mang đến cho bạn 500SMS sử dụng trong 30 ngày chỉ với 10.000đ, với ưu đãi hấp dẫn gói S10 thực sự phù hợp cho những chủ thuê bao có sở thích trao đổi, trò chuyện qua tin nhắn SMS.</p>
+<p style="text-align: justify;"><a href="http://dangky3g.net/wp-content/uploads/2015/06/s10-viettel.jpg"><img class=" size-medium wp-image-3268 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/06/s10-viettel-300x222.jpg" alt="s10-viettel" width="300" height="222" /></a></p>
+
+<h2 style="text-align: justify;">Cách đăng ký gói S10 của Viettel nhận 500SMS</h2>
+<p style="text-align: justify;"><strong>Soạn tin nhắn</strong>: <span style="color: #0000ff;"><strong>S10</strong></span> gửi <span style="color: #ff0000;"><strong>170</strong></span></p>
+<p style="text-align: justify;"><strong>Cước phí</strong>: Chỉ 10.000đ/ lần đăng ký.</p>
+<p style="text-align: justify;"><strong>Nội dung</strong>: Bạn sẽ có đến 500SMS nhắn tin nội mạng trong vòng 30 ngày</p>
+<p style="text-align: justify;"><strong>Đối tượng được tham gia chương trình khuyến mãi</strong>: Các thuê bao nhận được tin nhắn từ tổng đài.</p>
+<p style="text-align: justify;"><strong>Lưu ý</strong>: Bạn có thể soạn <span style="color: #0000ff;"><strong>KM</strong></span> gửi <span style="color: #ff0000;"><strong>266</strong></span> để kiểm tra xem mình có thuộc đối tượng đăng ký gói S10 Viettel hay không.</p>
+<p style="text-align: justify;">Đây là một trong những gói cước khuyến mãi tin nhắn của Viettel có số lượng tin nhắn và thời gian sử dụng “khủng” nhất.</p>
+<p style="text-align: justify;">Ngoài ra còn nhiều ưu đãi hấp dẫn về <a href="http://dangky3g.net/huong-dan-dang-ky-mien-phi-goi-va-nhan-tin-noi-mang-viettel/">gọi nội mạng</a> hay <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-viettel/">dịch vụ 3G Viettel</a> được tung ra trong dịp hè 2015 này, truy cập dangky3g.net thường xuyên để cập nhật những thông tin mới nhất nhé!!!</p>
