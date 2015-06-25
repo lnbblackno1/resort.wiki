@@ -1,0 +1,11 @@
+<p style="text-align: justify;">Một <a href="http://dangky3g.net/khuyen-mai/khuyen-mai-mobifone/">tin khuyến mãi Mobifone</a> cực hot không thể bỏ qua, trong 1 tuần từ 23 đến 29/6/2015 bạn chỉ cần <a href="http://dangky3g.net/dang-ky-goi-3g-d5-gia-5-000dngay-mobifone/">đăng ký gói D5 Mobifone</a> “<span style="color: #ff0000;"><strong>3 lần</strong></span>” sẽ được <strong><a href="http://dangky3g.net/khuyen-mai-mua-1-tang-1-khi-dang-ky-goi-d5-cua-mobifone/" target="_blank">ưu đãi mua 1 tặng 1 gói D5</a></strong> vào thời gian ngay sau đó.</p>
+<p style="text-align: justify;"><a href="http://dangky3g.net/wp-content/uploads/2015/06/uu-dai-mua-1-tang-1-d5-mobi.jpg"><img class=" size-medium wp-image-3429 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/06/uu-dai-mua-1-tang-1-d5-mobi-300x169.jpg" alt="uu-dai-mua-1-tang-1-d5-mobi" width="300" height="169" /></a></p>
+
+<h2 style="text-align: justify;">Thông tin ưu đãi gói cước mua 1 tặng 1 gói D5 Mobifone</h2>
+<p style="text-align: justify;"><strong>Để đăng ký gói D5 soạn</strong>: <span style="color: #0000ff;"><strong>D5</strong></span> gửi <span style="color: #ff0000;"><strong>999</strong></span></p>
+<p style="text-align: justify;"><strong>Điều kiện áp dụng:</strong></p>
+<p style="text-align: justify;">– Khách hàng đăng ký sử dụng 3 gói D5 trong tuần từ 23 – 29/6/2015.</p>
+<p style="text-align: justify;"><strong>Ưu đãi từ Mobifone:</strong></p>
+<p style="text-align: justify;">– Nhận ngay ưu đãi mua 1 tặng 1 gói D5 từ 1 – 7/7/2015 tức là khi đăng ký gói D5 trong thời gian này khách hàng sẽ được tặng miễn phí 1 gói D5.</p>
+<p style="text-align: justify;">Ngoài <strong><em>ưu đãi mua 1 tặng 1 gói D5 Mobifone</em></strong> các bạn còn có thể tham khảo <a href="http://dangky3g.net/nhung-goi-cuoc-3g-cua-mang-mobifone/">các gói cước 3G Mobifone trọn gói</a> tại website để có thêm nhiều lựa chọn phù hợp hơn với nhu cầu của mình.</p>
+<p style="text-align: justify;"><em>Chúc các bạn đăng ký ưu đãi mua 1 tặng 1 gói D5 thành công!!!</em></p>
