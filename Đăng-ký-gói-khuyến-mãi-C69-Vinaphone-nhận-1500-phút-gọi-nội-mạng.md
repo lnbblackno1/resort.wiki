@@ -1,0 +1,10 @@
+<p style="text-align: justify;">Một trong <a href="http://dangky3g.net/huong-dan-dang-ky-cac-goi-khuyen-mai-goi-noi-mang-vinaphone/">các gói khuyến mãi nội mạng Vinaphone</a> hấp dẫn và được ưa chuộng nhất đó là <strong><a href="http://dangky3g.net/dang-ky-goi-khuyen-mai-c69-vinaphone-nhan-1500-phut-goi-noi-mang/" target="_blank">gói cước C69 Vinaphone</a></strong>, khi đăng ký với cú pháp C69 gửi 900 bạn sẽ nhận được 1500 phút gọi nội mạng miễn phí cùng các ưu đãi tin nhắn.</p>
+<p style="text-align: justify;"><a href="http://dangky3g.net/wp-content/uploads/2015/07/goi-c69-vinaphone.jpg"><img class=" size-medium wp-image-4180 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/07/goi-c69-vinaphone-300x225.jpg" alt="goi-c69-vinaphone" width="300" height="225" data-id="4180" /></a></p>
+
+<h2 style="text-align: justify;">Cách đăng ký gói thoại C69 Vinaphone 1500 phút nội mạng</h2>
+<p style="text-align: justify;"><strong>- Soạn tin nhắn</strong>: <span style="color: #0000ff;"><strong>C69</strong></span> gửi <span style="color: #ff0000;"><strong>900</strong></span></p>
+<p style="text-align: justify;"><strong>- Cước phí đăng ký</strong>: 69,000đ/lần đăng ký</p>
+<p style="text-align: justify;"><strong>Ưu đãi</strong> : 1500 phút gọi nội mạng Vinaphone và cố định VNPT và 30sms nhắn tin nội mạng trong nước sử dụng trong vòng 30 ngày.</p>
+<p style="text-align: justify;">Đối tượng áp dụng: các thuê bao Vinaphone trả trước thuộc một số khi vực. Để kiểm tra các chuong trình khuyến mãi dành cho mình thuê bao bấm: <strong>*091#</strong> rồi bấm Gọi -&gt; sẽ có tin nhắn từ 900 thông báo chi tiết về <a href="http://dangky3g.net/khuyen-mai-vinaphone/">các chương trình khuyến mãi</a> mà thuê bao được hưởng.</p>
+<p style="text-align: justify;"><strong>Xem thêm</strong>: <a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-vinaphone/">Cách cài đặt 3G Vinaphone</a>.</p>
+<p style="text-align: justify;"><em>Chúc các bạn đăng ký gói C69 thành công !</em></p>
