@@ -1,0 +1,13 @@
+<p style="text-align: justify;">Với <strong><a href="http://dangky3g.net/huong-dan-dang-ky-cac-goi-khuyen-mai-goi-noi-mang-vinaphone/">gói khuyến mãi nội mạng Vinaphone</a></strong> C50, chắc hẳn bạn sẽ tiết kiệm được kha khá chi phí gọi thoại và nhắn tin hằng ngày. Khi <strong><a href="http://dangky3g.net/dang-ky-goi-c50-vinaphone-tang-50-phut-goi-va-50-sms/" target="_blank">đăng ký gói C50 Vinaphone</a></strong> bạn sẽ nhận được 50 phút nội mạng cùng 50 tin nhắn nội mạng sử dụng trong vòng 24h chỉ với 5.000đ.</p>
+<p style="text-align: justify;"><a href="http://dangky3g.net/wp-content/uploads/2015/08/goi-c50-vinaphone.jpg"><img class=" size-medium wp-image-4705 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/08/goi-c50-vinaphone-300x225.jpg" alt="goi-c50-vinaphone" width="300" height="225" data-id="4705" /></a></p>
+<p style="text-align: justify;"><strong>Gói khuyến mãi C50 Vinaphone tặng 50 phút gọi và 50 sms</strong></p>
+<p style="text-align: justify;">Đăng ký soạn: <span style="color: #0000ff;">C50</span> gửi <span style="color: #ff0000;">900</span></p>
+<p style="text-align: justify;">Giá cước: 5.000đ/lần đăng ký</p>
+<p style="text-align: justify;">Ưu đãi: tặng 50 phút gọi nội mạng và 50 sms nội mạng Vinaphone sử dụng trong 24h</p>
+<p style="text-align: justify;">Hủy gói soạn: <span style="color: #ff0000;">HUY</span> <span style="color: #0000ff;">C50</span> gửi về <span style="color: #ff0000;">900</span></p>
+<p style="text-align: justify;">Gói cước tự động gia hạn</p>
+<p style="text-align: justify;"><strong>Điều kiện để thuê bao Vinaphone đăng ký gói khuyến mãi C50</strong></p>
+<p style="text-align: justify;">– Là thuê bao di động trả trước của Vinaphone.</p>
+<p style="text-align: justify;">– Nhận được tin nhắn khuyến mãi từ hệ thống tổng đài Vinaphone gửi đến. Soạn <span style="color: #0000ff;">CTKM</span> gửi <span style="color: #ff0000;">900</span> hoặc bấm *091#OK để kiểm tra mình có nằm trong danh sách <strong><a href="http://dangky3g.net/khuyen-mai-vinaphone/">khuyến mãi Vinaphone</a></strong> không nhé!</p>
+<p style="text-align: justify;">Nếu có nhu cầu giải trí, hãy tham khảo <strong><a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-vinaphone/">các gói 3G Vinaphone</a></strong> để tiết kiệm thêm chi phí so với gói cước 3G mặc định nhé.</p>
+<p style="text-align: justify;"><em>Chúc các bạn đăng ký gói khuyến mãi C50 Vinaphone thành công!!!</em></p>
