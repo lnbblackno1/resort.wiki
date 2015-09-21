@@ -1,0 +1,12 @@
+<p style="text-align: justify;"><strong><a href="http://dangky3gvina.com/dang-ky-3g-m50-vinaphone.html" target="_blank">Gói 3G M50 Vinaphone</a></strong> là một trong các gói cước giới hạn dung lượng dành cho người dùng ở mức trung bình, khi <em><strong>đăng ký gói 3G M50 Vinaphone</strong></em> mang lại cho khách hàng 500Mb dung lượng tốc độ cao khi truy cập internet chỉ với 50.000đ/tháng.</p>
+<p style="text-align: justify;"><a href="http://dangky3gvina.com/wp-content/uploads/2015/07/goi-m50-vinaphone.jpg"><img class=" size-medium wp-image-780 aligncenter" src="http://dangky3gvina.com/wp-content/uploads/2015/07/goi-m50-vinaphone-300x200.jpg" alt="goi-m50-vinaphone" width="300" height="200" /></a></p>
+
+<h2 style="text-align: justify;">Đăng ký 3G gói M50 của Vinaphone bằng SMS</h2>
+<p style="text-align: justify;">Soạn tin nhắn: <span style="color: #ff0000;">DK1</span> <span style="color: #0000ff;">M50</span> gửi <span style="color: #ff0000;">7089</span></p>
+<p style="text-align: justify;">Giá cước: 50.000đ/tháng.</p>
+<p style="text-align: justify;">Lưu lượng: 500MB</p>
+<p style="text-align: justify;">Phí vượt cước: 0.5đ/KB.</p>
+<p style="text-align: justify;"><strong>Đối tượng sử dụng dịch vụ:</strong> Tất cả các thuê bao trả trước và trả sau của <strong><a href="http://dangky3gvina.com/" target="_blank">Vinaphone</a></strong> sử dụng điện thoại hỗ trợ truy cập Internet có thể đăng ký 3G.</p>
+<p style="text-align: justify;"><strong>Chi tiết dịch vụ</strong>: Khi sử dụng <strong><a href="http://dangky3gvina.com/cac-goi-cuoc-3g-cua-vinaphone.html" target="_blank">gói cước 3G Vinaphone</a></strong> M50 khách hàng sẽ được truy cập internet tốc độ cao trong giới hạn 500 Mbps/ Tháng. Nếu sử dụng vượt quá dung lượng cho phép thì khách hàng vẫn có thể sử dụng tiếp dịch vụ 3G của Vinaphone nhưng chi phí vượt là  0.5đ/Kb.</p>
+<p style="text-align: justify;">Nếu không muốn bị tính cước vượt gói, có thể tham khảo cách <strong><a href="http://dangky3gvina.com/huong-dan-dang-ky-goi-max-vinaphone.html" target="_blank">đăng ký gói Max</a></strong>, đây là gói cước 3G trọn gói Vinaphone giúp bạn không còn lo lắng chi phí vượt gói nữa.</p>
+<p style="text-align: justify;"><em>Chúc các bạn đăng ký gói 3G M50 Vinaphone thành công.</em></p>
