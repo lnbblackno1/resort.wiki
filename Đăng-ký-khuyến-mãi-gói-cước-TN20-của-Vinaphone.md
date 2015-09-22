@@ -1,0 +1,13 @@
+<p style="text-align: justify;"><strong>TN20 Vinaphone</strong> là gói cước khuyến mãi hấp dẫn dành cho các thuê bao có nhu cầu <strong><a href="http://dangky3gvina.com/dang-ky-cac-goi-cuoc-khuyen-mai-goi-noi-mang-vinaphone.html" target="_blank">gọi nội mạng Vinaphone</a></strong> và ngoại mạng. Chỉ với 6.000đ khi <strong><a href="http://dangky3gvina.com/dang-ky-khuyen-mai-goi-cuoc-tn20-cua-vinaphone.html" target="_blank">đăng ký gói TN20 Vinaphone</a></strong> bạn sẽ nhận được ngay 20 phút gọi nội và ngoại mạng miễn phí có thời hạn 24h từ khi đăng ký.</p>
+<p style="text-align: justify;"><a href="http://dangky3gvina.com/wp-content/uploads/2015/09/goi-tn20-vinaphone.jpg"><img class=" size-full wp-image-1196 aligncenter" src="http://dangky3gvina.com/wp-content/uploads/2015/09/goi-tn20-vinaphone.jpg" alt="goi-tn20-vinaphone" width="500" height="331" /></a></p>
+<p style="text-align: justify;"><strong>Cách đăng ký gói TN20 Vinaphone gọi ngoại mạng giá rẻ:</strong></p>
+<p style="text-align: justify;">Thuê bao tham gia đăng ký với cú pháp tin nhắn : <span style="color: #ff0000;">TN20</span> gửi <span style="color: #0000ff;">900</span>.</p>
+<p style="text-align: justify;">Trong đó:</p>
+<p style="text-align: justify;">–   Cước phí đăng ký: 6,000đ/lần</p>
+<p style="text-align: justify;">–   Thời hạn sử dụng: 24h</p>
+<p style="text-align: justify;">–   Ưu đãi: miễn phí 20 phút gọi ngoại mạng trong nước</p>
+<p style="text-align: justify;">–   Gói TN20 Vinaphone được đăng ký tối đa là 2 lần/ngày</p>
+<p style="text-align: justify;"><strong>Gói cước TN20</strong> khuyến mãi gọi ngoại mạng của <strong><a href="http://dangky3gvina.com/" target="_blank">Vinaphone</a></strong> này sẽ tự động được gia hạn nên nếu muốn <strong>hủy TN20 Vinaphone</strong>, thuê bao soạn tin: <span style="color: #ff0000;">HUY</span> <span style="color: #0000ff;">TN20</span> gửi <span style="color: #ff0000;">900</span>.</p>
+<p style="text-align: justify;">Đối tượng sử dụng: <strong><em>Gói cước TN20 Vinaphone</em></strong> áp dụng cho các thuê bao trả trước đáp ứng đầy đủ điều kiện và nằm trong danh sách <strong><a href="http://dangky3gvina.com/khuyen-mai" target="_blank">khuyến mãi của Vinaphone</a></strong>, gọi 9191 để kiểm tra.</p>
+<p style="text-align: justify;">Nếu có nhu cầu giải trí internet, bạn hãy tham khảo <strong><a href="http://dangky3gvina.com/cac-goi-cuoc-3g-cua-vinaphone.html" target="_blank">các gói cước 3G Vinaphone</a></strong> để tiết kiệm chi phí khi sử dụng dịch vụ nhé.</p>
+<p style="text-align: justify;"><em>Chúc các bạn đăng ký gói TN20 Vinaphone thành công!!!</em></p>
