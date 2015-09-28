@@ -1,0 +1,19 @@
+<p style="text-align: justify;">Giống như các thuê bao trả trước, các thuê bao trả sau của Vietnamobile cũng có nhu cầu sử dụng 3G, tuy nhiên lại không hiểu rõ <em><strong>làm sao để đăng ký 3G Vietnamobile trả sau</strong></em>? Bởi vậy <strong><a href="http://dangky3g.net/" target="_blank">dangky3g.net</a></strong> đã tìm hiểu và đưa ra một vài thông tin về cách <strong><a href="http://dangky3g.net/dang-ky-cac-goi-cuoc-3g-vietnamobile-tra-sau/" target="_blank">đăng ký 3G Vietnamobile trả sau</a></strong> để mọi người tham khảo.</p>
+<p style="text-align: justify;"><a href="http://dangky3g.net/wp-content/uploads/2015/08/dang-ky-3g-vietnamobile-tra-sau.jpg"><img class=" size-full wp-image-5121 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/08/dang-ky-3g-vietnamobile-tra-sau.jpg" alt="dang-ky-3g-vietnamobile-tra-sau" width="300" height="200" data-id="5121" /></a></p>
+<p style="text-align: justify;"><strong>Cách đăng ký các gói cước 3G Vietnamobile trả sau</strong></p>
+<p style="text-align: justify;">Trước khi <em>đăng ký các gói cước 3G Vietnamobile trả sau</em> bạn phải đăng ký dịch vụ 3G theo cú pháp:</p>
+<p style="text-align: justify;">*<span style="color: #ff0000;">345</span>#<span style="color: #0000ff;">OK</span> &lt;miễn phí&gt;</p>
+<p style="text-align: justify;">– Đăng ký các gói 3G Flexi Data Vietnamobile</p>
+<p style="text-align: justify;">Để đăng ký sử dụng dịch vụ 3G Vietnamobile trả sau có tính cước khách hàng cần phải đăng ký Flexi Data theo cú pháp:</p>
+<p style="text-align: justify;"><span style="color: #ff0000;">DK</span> <span style="color: #0000ff;">DATA</span> gửi <span style="color: #ff0000;">345</span> &lt;miễn phí&gt;</p>
+<p style="text-align: justify;">– Hủy các gói 3G Vietnamobile</p>
+<p style="text-align: justify;">Để hủy các gói 3G Vietnamobile vui lòng liên hệ ra cửa hàng</p>
+<p style="text-align: justify;"><strong>Cách tính cước 3G của Vietnamobile trả sau.</strong></p>
+<p style="text-align: justify;">Khác với khi <strong><a href="http://dangky3g.net/dang-ky-cac-goi-cuoc-3g-vietnamoblie/" target="_blank">đăng ký 3G Vietnamobile</a></strong> trả trước, cách tính cước 3G Vietnamobile trả sau không chia ra từng gói mặc định mà phụ thuộc vào mức sử dụng của chủ thuê bao.</p>
+<p style="text-align: justify;">–  Cước khởi điểm trong tháng là 40.000 cho 1,3 GB đầu tiên</p>
+<p style="text-align: justify;">–  Khi dung lượng data đạt đến 1,3GB hệ thống tính cước phí là 75đ/15KB cho đến khi đạt tổng cước phí trong tháng là 80.000đ. Lúc đó, thuê bao khách hàng sẽ được miễn phí truy cập cho đến 2,2GB.</p>
+<p style="text-align: justify;">– Khi dung lượng đạt đến 2,2 GB hệ thống tính cước phí là 75đ/15KB cho đến khi đạt tổng cước phí trong tháng là 125.000đ. Lúc đó, thuê bao khách hàng sẽ được miễn phí truy cập cho đến 3G.</p>
+<p style="text-align: justify;">– Khi dung lượng đạt đến 3G hệ thống tính cước phí là 75đ/15KB cho đến khi đạt tổng cước phí trong tháng là 200.000đ. Lúc đó, thuê bao khách hàng sẽ được miễn phí truy cập cho đến 5G.</p>
+<p style="text-align: justify;">– Khi dung lượng data trên mức 5G hệ thống sẽ tính cước phí 75đ/15KB cho đến khi đạt mức 40.000đ và tiếp tục chu kì tuần hoàn trên.</p>
+<p style="text-align: justify;">Như vậy, cước tối thiểu khi dùng <em><strong>3G Vietnamobile trả sau</strong></em> là 40.000đ/1,3GB và tối đa là 200.000đ/5GB data, tham khảo <strong><a href="http://dangky3g.net/huong-dan-vietnamobile/" target="_blank">hướng dẫn</a></strong> trên để lựa chọn cho mình mức cước ưng ý nhé.</p>
+<p style="text-align: justify;"><em>Chúc các bạn đăng ký 3G Vietnamobile trả sau thành công!!!</em></p>
