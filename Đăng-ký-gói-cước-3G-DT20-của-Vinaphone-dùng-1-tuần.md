@@ -1,0 +1,15 @@
+<p style="text-align: justify;">Với nhiều thuê bao đang sử dụng <strong><a href="http://dangky3gvina.com/dang-ky-goi-cuoc-3g-1-ngay-d1-cua-vinaphone.html" target="_blank">gói D1 Vinaphone</a></strong> thì tình trạng “hết giờ chưa hết tiền” không phải là hiếm khi mà bạn có tới 1GB data nhưng chỉ có thời hạn 1 ngày.</p>
+<p style="text-align: justify;">Với <em><strong>gói DT20 Vinaphone</strong></em> bạn không còn phải lo lắng về vấn đề này nữa bởi thời gian sử dụng của bạn lên tới 7 ngày. Cụ thể khi <strong><a href="http://dangky3gvina.com/dang-ky-goi-cuoc-3g-dt20-cua-vinaphone-dung-1-tuan.html" target="_blank">đăng ký gói DT20 Vinaphone</a></strong> bạn sẽ nhận được 1Gb data sử dụng trong vòng 7 ngày chỉ với 20.000đ.</p>
+<p style="text-align: justify;"><a href="http://dangky3gvina.com/wp-content/uploads/2015/09/goi-dt20-vinaphone.jpg"><img class=" wp-image-1231 aligncenter" src="http://dangky3gvina.com/wp-content/uploads/2015/09/goi-dt20-vinaphone.jpg" alt="goi-dt20-vinaphone" width="400" height="258" /></a></p>
+
+<h2 style="text-align: justify;">Thông tin gói cước 3G DT20 Vinaphone dùng trong 7 ngày</h2>
+<p style="text-align: justify;">Đăng ký gói DT20 Vinaphone soạn: <span style="color: #ff0000;">DT20</span> <span style="color: #0000ff;">ON</span> gửi <span style="color: #ff0000;">888</span> hoặc thuê bao bấm *<span style="color: #ff0000;">091</span>*<span style="color: #0000ff;">21</span># <span style="color: #ff0000;">OK</span></p>
+<p style="text-align: justify;">– Cước phí đăng ký: 20,000đ/lần đăng ký</p>
+<p style="text-align: justify;">– Thời hạn sử dụng: 7 ngày (1 tuần)</p>
+<p style="text-align: justify;">– Dung lượng data miễn phí: 1GB</p>
+<p style="text-align: justify;">– Gói cước tự động gia hạn</p>
+<p style="text-align: justify;">– Hủy gói DT20 Vinaphone theo cú pháp: <span style="color: #ff0000;">HUY</span> <span style="color: #0000ff;">DT20</span> gửi <span style="color: #ff0000;">888</span>.</p>
+<p style="text-align: justify;">– Đối tượng tham gia: Thuê bao trả trước <strong><a href="http://dangky3gvina.com/" target="_blank">Vinaphone</a></strong> nhận được tin nhắn khuyến mãi mời tham gia <em>gói DT20 Vinaphone</em>.</p>
+<p style="text-align: justify;">Nếu không được tham gia <strong>gói DT20</strong> thì các bạn có thể tham khảo <strong><a href="http://dangky3gvina.com/cac-goi-cuoc-3g-cua-vinaphone.html" target="_blank">các gói 3G Vinaphone trọn gói</a></strong> để thoải mái sử dụng mà không bận tâm tới chi phí hay <strong><a href="http://dangky3gvina.com/huong-dan-kiem-tra-dung-luong-data-3g-cua-vinaphone.html" target="_blank">dung lượng</a></strong> trong vòng 1 tháng nhé.</p>
+<p style="text-align: justify;"><strong>Xem thêm</strong>: <strong><a href="http://dangky3gvina.com/khuyen-mai" target="_blank">Các tin khuyến mãi Vinaphone</a></strong>.</p>
+<p style="text-align: justify;"><em>Chúc các bạn đăng ký gói DT20 của Vinaphone thành công!!!</em></p>
