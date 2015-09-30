@@ -1,0 +1,15 @@
+<p style="text-align: justify;">Chắc hẳn đối với nhiều thuê bao <strong><a href="http://dangky3g.net/viettel/" target="_blank">Viettel</a></strong> thì dịch vụ <strong><a href="http://dangky3g.net/huong-dan-cach-chuyen-tien-mang-viettel/" target="_blank">chuyển tiền Viettel</a></strong> là một cứu cánh hữu ích khi tài khoản lâm vào tình trạng hết tiền bất khả kháng, tuy nhiên nhiều thuê bao lâm vào tình trạng quên hoặc <em><strong>mất mật khẩu chuyển tiền Viettel</strong></em> khiến cho không thể tiếp tục sử dụng.</p>
+<p style="text-align: justify;">Dưới đây là hướng dẫn cách <strong><a href="http://dangky3g.net/huong-dan-cach-lay-lai-mat-khau-chuyen-tien-viettel/" target="_blank">lấy lại mật khẩu chuyển tiền Viettel</a></strong> với chỉ một vài bước đơn giản, giúp cho các thuê bao có thể dễ dàng tiếp tục sử dụng dịch vụ bắn tiền mà không mất nhiều thời gian dò mật khẩu.</p>
+<p style="text-align: justify;"><a href="http://dangky3g.net/wp-content/uploads/2015/09/tim-mat-khau-chuyen-tien-viettel.png"><img class=" size-medium wp-image-5416 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/09/tim-mat-khau-chuyen-tien-viettel-300x273.png" alt="tim-mat-khau-chuyen-tien-viettel" width="300" height="273" data-id="5416" /></a></p>
+
+<h2 style="text-align: justify;">Hướng dẫn cách lấy lại mật khẩu chuyển tiền Viettel</h2>
+<p style="text-align: justify;">– Đầu tiên bạn cần phải có mã số cá nhân, các bạn có thể thử trong những cách sau:</p>
+<p style="text-align: justify;">+ Liên hệ tổng đài Viettel để được cấp mã số cá nhân</p>
+<p style="text-align: justify;">+ Soạn tin <span style="color: #ff0000;">TRAMA</span> <span style="color: #0000ff;">SDT1</span> <span style="color: #ff0000;">SDT2</span> <span style="color: #0000ff;">SDT3</span> gửi <span style="color: #ff0000;">143</span>. Trong đó SDT1, SDT2, SDT3 là 3 số điện thoại mà bạn thường xuyên liên lạc trong thời gian gần đây.</p>
+<p style="text-align: justify;">+ Còn nếu như bạn đã có mã số cá nhân rồi thì có thể bỏ qua bước này.</p>
+<p style="text-align: justify;">– Bước 2: Khôi phục lại mật khẩu gửi tiền.</p>
+<p style="text-align: justify;">+ Bạn hãy soạn tin nhắn <span style="color: #ff0000;">KP</span> <span style="color: #0000ff;">MaSoCaNhan</span> gửi <span style="color: #ff0000;">136</span>.</p>
+<p style="text-align: justify;">+ Sau khi gửi tin nhắn bạn sẽ nhận lại được ngay mật khẩu chuyển tiền.</p>
+<p style="text-align: justify;">Chỉ với vài bước đơn giản, bạn đã có thể tìm <em><strong>lại mật khẩu bắn tiền Viettel</strong></em> và có thể thoải mái chia sẻ tài khoản của mình với người thân rồi, thật tiện lợi phải không nào.</p>
+<p style="text-align: justify;">Đừng quên tham khảo thêm các <strong><a href="http://dangky3g.net/khuyen-mai-viettel/" target="_blank">tin khuyến mãi Viettel</a></strong> tại website để tiết kiệm chi phí khi sử dụng các dịch vụ của Viettel nhé.</p>
+<p style="text-align: justify;"><em>Chúc các bạn tìm lại mật khẩu chuyển tiền Viettel thành công!!!</em></p>
