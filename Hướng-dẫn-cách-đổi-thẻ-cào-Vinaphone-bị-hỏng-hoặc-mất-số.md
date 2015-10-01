@@ -1,0 +1,12 @@
+<p style="text-align: justify;">Chắc hẳn ai trong số chúng ta cũng từng gặp trường hợp mua thẻ cào nhưng không thể sử dụng vì vô tình làm mất dãy số dưới lớp bạc, nếu là thẻ cào có mệnh giá cao thì thực sự là thảm họa. Bây giờ bạn đã có thể yên tâm vì <strong><a href="http://dangky3g.net/" target="_blank">Vinaphone</a></strong> đã cho phép bạn <strong><a href="http://dangky3g.net/huong-dan-cach-doi-the-cao-vinaphone-bi-hong-hoac-mat-so/" target="_blank">đổi thẻ cào Vinaphone bị hỏng hoặc mất số</a></strong> rất tiện lợi, giúp bạn có thể yên tâm hơn trong quá trình sử dụng dịch vụ.</p>
+<p style="text-align: justify;"><a href="http://dangky3g.net/wp-content/uploads/2015/10/doi-the-cao-vinaphone.jpg"><img class=" size-medium wp-image-5425 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/10/doi-the-cao-vinaphone-300x231.jpg" alt="doi-the-cao-vinaphone" width="300" height="231" data-id="5425" /></a></p>
+<p style="text-align: justify;"><strong>Hướng dẫn cách đổi thẻ cào Vinaphone bị hỏng hoặc mất số</strong></p>
+<p style="text-align: justify;">– Đầu tiên bạn phải đáp ứng được 2 điều kiện dưới đây để được đổi thẻ cào Vinaphone mới:</p>
+<p style="text-align: justify;">+ Trên thẻ cào phải còn thấy nguyên dãy số Seri.</p>
+<p style="text-align: justify;">+ Và thẻ cào Vinaphone của bạn chưa từng được sử dụng.</p>
+<p style="text-align: justify;">Sau khi đáp ứng điều kiện bạn chỉ cần</p>
+<p style="text-align: justify;">– Đến ngay địa điểm giao dịch của Vinaphone,VNPT gần nhất để được hỗ trợ đổi thẻ cào mới. Khi đi bạn cần mang thẻ cào điện thoại Vinaphone đã bị hỏng cùng CMND nhé!</p>
+<p style="text-align: justify;">Với những thẻ cào có mệnh giá cao thì đây thực sự là một lưu ý quan trọng phải không nào, đừng quên theo dõi mục <strong><a href="http://dangky3g.net/khuyen-mai-vinaphone/" target="_blank">Tin khuyến mãi Vinaphone</a></strong> để cập nhật các khuyến mãi hấp dẫn giúp tiết kiệm chi phí nhé.</p>
+<p style="text-align: justify;"><strong>Xem thêm</strong>: <strong><a href="http://dangky3g.net/dang-ky-goi-3g-d1-vinaphone-1gb-data-chi-voi-5-000d/" target="_blank">Gói 3G 1 ngày Vinaphone</a></strong></p>
+<p style="text-align: justify;"><em>Chúc các bạn thành công với hướng dẫn đổi thẻ cào Vinaphone trên!!!</em></p>
+<p style="text-align: justify;"></p>
