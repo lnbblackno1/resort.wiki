@@ -1,0 +1,9 @@
+<p style="text-align: justify;">Như thường lệ, <strong><a href="http://dangky3g.net/mobifone" target="_blank">Mobifone</a></strong> lại vừa đưa ra thông tin về chương trình <strong><a href="http://dangky3g.net/khuyen-mai-hoa-mang-mobifone-tra-sau-thang-102015/" target="_blank">khuyến mãi hòa mạng Mobifone trả sau tháng 10/2015</a></strong>. Rất nhiều ưu đãi như phút <strong><a href="http://dangky3g.net/mobifone-cung-cap-nhieu-goi-khuyen-mai-noi-mang-hap-dan/">gọi nội mạng</a></strong>, giảm giá khi <strong><a href="http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/" target="_blank">dang ky 3G Mobifone</a></strong> đang chờ đợi các khách hàng là cá nhân hay doanh nghiệp.</p>
+<p style="text-align: justify;"><a href="http://dangky3g.net/wp-content/uploads/2015/10/km-hoa-mang-moi-mobifone-tra-sau-thang-10.jpg"><img class=" size-medium wp-image-5446 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/10/km-hoa-mang-moi-mobifone-tra-sau-thang-10-300x189.jpg" alt="km-hoa-mang-moi-mobifone-tra-sau-thang-10" width="300" height="189" data-id="5446" /></a></p>
+<p style="text-align: justify;"><strong>Chi tiết khuyến mãi hòa mạng Mobifone trả sau tháng 10/2015:</strong></p>
+<p style="text-align: justify;">Thời gian khuyến mãi:</p>
+<p style="text-align: justify;">– Từ ngày 1/10 đến 31/10/2015</p>
+<p style="text-align: justify;">Đối tượng áp dụng:</p>
+<p style="text-align: justify;">– Chỉ áp dụng cho các khách hàng cá nhân có nhu cầu <strong>hòa mạng trả sau Mobifone</strong> tại Hồ Chí Minh, Đà Nẵng, Cần Thơ, Vũng Tàu</p>
+<p style="text-align: justify;">Rất nhiều ưu đãi hấp dẫn phải không nào, nhanh tay hòa mạng trả sau để vô tư gọi nội mạng hay giảm giá khi <strong><a href="http://dangky3g.net/cach-dang-ky-3g-goi-miu-mobifone/" target="_blank">đăng ký gói Miu</a></strong> để thoải mái thư giãn và giải trí trên internet nhé!</p>
+<p style="text-align: justify;"></p>
