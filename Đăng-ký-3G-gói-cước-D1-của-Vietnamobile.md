@@ -1,0 +1,12 @@
+<p style="text-align: justify;"><em>Đối với nhiều thuê bao <strong><a href="http://dangky3g.net/vietnamobile/" target="_blank">Vietnamobile</a></strong> không có nhu cầu sử dụng 3G một cách thường xuyên thì 1 gói cước 3G có thể đăng ký bất kì lúc nào, sử dụng trong ngày là một lựa chọn hợp lý.</em></p>
+<p style="text-align: justify;">Cụ thể <strong><a href="http://dangky3g.net/dang-ky-3g-goi-cuoc-d1-cua-vietnamobile/" target="_blank">gói cước 3G D1 Vietnamobile</a></strong> mang đến cho khách hàng quyền truy cập internet thông qua 3G Vietnamobile với giá 5.000đ/ngày. Sau khi <em><strong>đăng ký gói D1 Vietnamobile</strong></em> bạn sẽ nhận được 120Mb data sử dụng trong ngày.</p>
+<p style="text-align: justify;"><a href="http://dangky3g.net/wp-content/uploads/2015/09/goi-d1-vietnamobile.jpg"><img class=" size-medium wp-image-5241 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/09/goi-d1-vietnamobile-300x200.jpg" alt="goi-d1-vietnamobile" width="300" height="200" data-id="5241" /></a></p>
+<p style="text-align: justify;"><strong>Chi tiết gói cước 3G D1 của Vietnamobile</strong></p>
+<p style="text-align: justify;">Đăng ký soạn: <span style="color: #ff0000;">DK</span> <span style="color: #0000ff;">D1</span> gửi <span style="color: #ff0000;">345</span></p>
+<p style="text-align: justify;">Giá cước: 5.000đ/ngày</p>
+<p style="text-align: justify;">Dung lượng: 120Mb</p>
+<p style="text-align: justify;">Cước vượt gói: 75d/15kB</p>
+<p style="text-align: justify;">Để hủy gói D1 Vietnamobile soạn: <span style="color: #ff0000;">HUY</span> <span style="color: #0000ff;">D1</span> gửi <span style="color: #ff0000;">345</span></p>
+<p style="text-align: justify;">Cước phí được trừ vào tài khoản chính. Cước phát sinh 75 vnd/15 kb (5 vnd/kb) trừ vào tài khoản <strong><a href="http://dangky3g.net/dang-ky-cac-goi-goi-va-nhan-tin-noi-mang-vietnamobile/" target="_blank">gọi và nhắn tin nội mạng</a></strong>, tài khoản khuyến mại liên mạng và tài khoản chính.</p>
+<p style="text-align: justify;"><strong><a href="http://dangky3g.net/dang-ky-cac-goi-cuoc-3g-vietnamoblie/" target="_blank">Các gói 3G Vietnamobile</a></strong> được cung cấp tại 03 thành phố Hà Nội, TP. HCM và Đà Nẵng.</p>
+<p style="text-align: justify;"><em>Chúc các bạn đăng ký 3G gói D1 Vietnamobile thành công!!!</em></p>
