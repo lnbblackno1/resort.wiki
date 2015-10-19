@@ -1,0 +1,14 @@
+<p style="text-align: justify;">Chuỗi <strong><a href="http://dangky3g.net/tag/khuyen-mai-vinaphone-thang-10/" target="_blank">khuyến mãi Vinaphone tháng 10</a></strong> được tiếp tục với <em><strong>ưu đãi ngày phụ nữ Việt Nam</strong></em>, chương trình <strong><a href="http://dangky3g.net/vinaphone-tang-50-the-nap-ngay-phu-nu-viet-nam-2010/" target="_blank">khuyến mãi Vinaphone tặng 50% thẻ nạp ngày 20/10/2015</a></strong> được đưa ra dành cho các thuê bao trả trước.</p>
+<p style="text-align: justify;"><a href="http://dangky3g.net/wp-content/uploads/2015/10/km-vina-50-thumb-20-10.jpg"><img class=" size-full wp-image-5586 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/10/km-vina-50-thumb-20-10.jpg" alt="khuyen mai phu nu viet nam 20/10" width="400" height="278" data-id="5586" /></a></p>
+
+<h2 style="text-align: justify;">Thông tin CTKM 50% thẻ nạp của Vinaphone ngày 20/10/2015</h2>
+<p style="text-align: justify;">– Phạm vi áp dụng CTKM: Toàn quốc.</p>
+<p style="text-align: justify;">– Thời gian triển khai CTKM: Trong ngày 20/10/2015.</p>
+<p style="text-align: justify;">– Đối tượng ưu đãi: Khuyến mãi áp dụng cho tất cả các thuê bao trả trước của <a href="http://dangky3g.net/" target="_blank">Vinaphone</a> đang hoạt động, các thuê bao Ezcom, thuê bao trả sau chuyển sang trả trước, làm lại số, đổi số.</p>
+<p style="text-align: justify;">– Ưu đãi hấp dẫn:</p>
+<p style="text-align: justify;">+ Không phân biệt mệnh giá thẻ nạp và không giới hạn số lần nạp thẻ trong ngày.</p>
+<p style="text-align: justify;">+ Tặng 50% giá trị thẻ nạp, trong đó: 25% cộng vào tài khoản khuyến mãi (TKKM) cho phép thuê bao sử dụng ngoại mạng và 25% còn lại cộng vào tài khoản khuyến mãi 1 (TKKM1) cho phép thuê bao sử dụng <a href="http://dangky3g.net/huong-dan-dang-ky-cac-goi-khuyen-mai-goi-noi-mang-vinaphone/" target="_blank">nhắn tin và gọi nội mạng Vinaphone</a> VNPT.</p>
+<p style="text-align: justify;">+ Tặng 100% giá trị ngày sử dụng tương ứng với mệnh giá thẻ nạp cho các thuê bao VinaCard, Vina365.</p>
+<p style="text-align: justify;">Với <strong><a href="http://dangky3g.net/vinaphone-tang-50-the-nap-ngay-phu-nu-viet-nam-2010/" target="_blank">khuyến mãi ngày phụ nữ Việt Nam của Vinaphone</a></strong> bạn đã có thể nạp đầy tài khoản của mình, dành những lời chúc ý nghĩa dành cho người thân rồi phải không nào.</p>
+<p style="text-align: justify;">Xem thêm: <strong><a href="http://dangky3g.net/huong-dan-cach-ung-tien-mang-vinaphone/" target="_blank">Cách ứng tiền Vinaphone</a></strong>.</p>
+<p style="text-align: justify;"><em>Chúc bạn may mắn với khuyến mãi ngày Phụ nữ Việt Nam 20/10!</em></p>
