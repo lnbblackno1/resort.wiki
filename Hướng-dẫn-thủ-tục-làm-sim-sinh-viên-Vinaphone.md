@@ -1,0 +1,13 @@
+<p style="text-align: justify;">Ở bất cứ nhà mạng nào thì đối tượng khách hàng sinh viên luôn được ưu tiên nhất và <strong><a href="http://dangky3gvina.com/" target="_blank">Vinaphone</a></strong> cũng không phải ngoại lệ. Khi <em><strong>hòa mạng sim sinh viên Vinaphone</strong></em> các thuê bao sẽ được ưu đãi từ <strong><a href="http://dangky3gvina.com/cac-goi-cuoc-3g-cua-vinaphone.html" target="_blank">các gói 3G Vinaphone</a></strong> cho đến cước gọi và nhắn tin. Cùng tìm hiểu các <strong><a href="http://dangky3gvina.com/huong-dan-thu-tuc-lam-sim-sinh-vien-vinaphone.html" target="_blank">thủ tục làm sim sinh viên Vinaphone</a></strong> dưới đây để nhận ưu đãi nếu bạn đang là sinh viên nhé.</p>
+<p style="text-align: justify;"><a href="http://dangky3gvina.com/wp-content/uploads/2015/10/cach-hoa-mang-sim-sinh-vien-vinaphone.jpg"><img class=" size-medium wp-image-1337 aligncenter" src="http://dangky3gvina.com/wp-content/uploads/2015/10/cach-hoa-mang-sim-sinh-vien-vinaphone-300x200.jpg" alt="cách làm sim sinh viên vinaphone" width="300" height="200" /></a></p>
+
+<h2 style="text-align: justify;">Hướng dẫn các thủ tục làm sim sinh viên của Vinaphone</h2>
+<p style="text-align: justify;">– Các bạn phải là sinh viên các Trường Đại học, Cao đẳng, Trung cấp, Trung học dạy nghề tại Việt Nam.</p>
+<p style="text-align: justify;">– Các giấy tờ cần mang theo để làm <strong>thủ tục đăng ký Sim sinh Viên</strong>:</p>
+<p style="text-align: justify;">+ CMND.</p>
+<p style="text-align: justify;">+ Thẻ sinh viên hoặc giấy báo nhập học.</p>
+<p style="text-align: justify;">+ Số thuê bao sử dụng để chuyển đổi sang gói cước mới phải là số di động trả trước Vinaphone đang có hoặc số mua mới hoặc số được tặng.</p>
+<p style="text-align: justify;">– Sau khi chuẩn bị đầy đủ giấy tờ thì hãy đến trung tâm giao dịch Vinaphone gần nhất để <em>đăng ký sim sinh viên Vinaphone</em> nhé.</p>
+<p style="text-align: justify;">Nhanh tay hòa mạng và đăng ký ngay <strong><a href="http://dangky3gvina.com/dang-ky-goi-3g-hoc-sinh-sinh-vien-vinaphone.html" target="_blank">gói Max cho sinh viên</a></strong> hay các <strong><a href="http://dangky3gvina.com/dang-ky-cac-goi-cuoc-khuyen-mai-goi-noi-mang-vinaphone.html" target="_blank">gói gọi nội mạng Vinaphone</a></strong> để tận hưởng sự ưu đãi của Vinaphone dành cho các bạn nhé.</p>
+<p style="text-align: justify;">Xem thêm: <strong><a href="http://dangky3gvina.com/huong-dan-cach-ung-tien-cho-mang-vinaphone.html" target="_blank">Hướng dẫn ứng tiền Vinaphone</a></strong>.</p>
+<p style="text-align: justify;"><em>Chúc các bạn hòa mạng sim sinh viên Vinaphone thành công!!!</em></p>
