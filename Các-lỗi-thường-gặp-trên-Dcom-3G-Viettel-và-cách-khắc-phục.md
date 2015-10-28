@@ -1,0 +1,42 @@
+<p style="text-align: justify;">Đối với người dùng<strong> sim 3G Viettel</strong> thì USB 3G là một trong những thiết bị quan trọng trong cuộc sống hằng ngày, giúp ích rất nhiều trong quá trình học tập, làm việc hay giải trí. Dưới đây là <strong><a href="http://sim3gvivu.com/cac-loi-thuong-gap-tren-dcom-3g-viettel-va-cach-khac-phuc.html">một số lỗi thường gặp khi dùng USB 3G</a></strong> và cách khắc phục mà <strong><a href="http://sim3gvivu.com/" target="_blank">Sim 3G Vivu</a></strong> tổng hợp được, có thể giúp bạn sử dụng thiết bị này một cách hiệu quả hơn.</p>
+<p style="text-align: justify;"><a href="http://sim3gvivu.com/wp-content/uploads/2015/10/loi-dcom-3g-va-cach-khac-phuc.jpg"><img class=" size-full wp-image-337 aligncenter" src="http://sim3gvivu.com/wp-content/uploads/2015/10/loi-dcom-3g-va-cach-khac-phuc.jpg" alt="loi dcom 3g thuong gap" width="400" height="300" data-id="337" /></a></p>
+<p style="text-align: justify;"><strong>Lỗi cắm Dcom 3G vào và không có sóng</strong></p>
+<p style="text-align: justify;"><em>Nguyên nhân</em></p>
+<p style="text-align: justify;">+ Khi bạn chưa cài đủ Driver, máy tính không nhận thiết bị, cắm thẻ sim không đúng</p>
+<p style="text-align: justify;"><em>Cách khắc phục</em></p>
+<p style="text-align: justify;">+ Kiểm tra thẻ sim lắp đúng chưa?</p>
+<p style="text-align: justify;">+ Gỡ phần cài trước ra và cài lại</p>
+<p style="text-align: justify;">+ Khởi động lại máy tính</p>
+<p style="text-align: justify;"><strong>Lỗi Usb 3G tự ngắt kết nối liên tục</strong></p>
+<p style="text-align: justify;"><em>Nguyên nhân</em></p>
+<p style="text-align: justify;">+ Thiết bị quá nóng nên ảnh hưởng đến kết nối của máy tính</p>
+<p style="text-align: justify;"><em>Cách khắc phục</em></p>
+<p style="text-align: justify;">+ Sử dụng quạt tản nhiệt làm mát thiết bị.</p>
+<p style="text-align: justify;">+ Có thể vào Network anh Connection -&gt; Option -&gt; tích vào Redial if line is Dropped.</p>
+<p style="text-align: justify;"><strong>Usb 3G báo lỗi 619</strong></p>
+<p style="text-align: justify;">+ A connection to the remote computer could not be established, so the port used for thí connection was closed”</p>
+<p style="text-align: justify;"><em>Nguyên nhân</em></p>
+<p style="text-align: justify;">+ Usb 3G chỉ thương thích với 1 nhà mạng</p>
+<p style="text-align: justify;">+ Thẻ sim chưa được kích hoạt</p>
+<p style="text-align: justify;"><em>Cách khắc phục</em></p>
+<p style="text-align: justify;">+ Liên hệ với các cửa hảng viettel hoặc nhà cung cấp để kích hoạt thẻ sim</p>
+<p style="text-align: justify;">+ Cài đặt lại cấu hình cho thiết bị</p>
+<p style="text-align: justify;"><strong>Lỗi Usb 3G không tự cài đặt trên máy tính</strong></p>
+<p style="text-align: justify;"><em>Nguyên nhân</em></p>
+<p style="text-align: justify;">+ Trình Autorrun không tự động chạy.</p>
+<p style="text-align: justify;"><em>Cách khắc phục</em></p>
+<p style="text-align: justify;">+ Disable chương trình antivirus sau đó khởi động lại máy tính và cài đặt lại hoặc cài đặt thủ công Driver cho Dcom 3G.</p>
+<p style="text-align: justify;">+ Vào My Computer -&gt; Dcom 3G -&gt; chạy file Autorun -&gt; cài đặt bình thường</p>
+<p style="text-align: justify;"><strong>Usb 3G lỗi báo thiết bị đã ngắt kết nối hoặc không sẵn sàng</strong></p>
+<p style="text-align: justify;"><em>Nguyên nhân</em></p>
+<p style="text-align: justify;">+ Do antivirus, do xung đột với một phần mềm tích hợp trong máy tính, do kết nối giữa usb và máy tính gặp vấn đề</p>
+<p style="text-align: justify;"><em>Cách khắc phục</em></p>
+<p style="text-align: justify;">+ Gỡ phần mềm ra cài lại</p>
+<p style="text-align: justify;">+ Khởi động lại máy tính chạy phần mềm usb 3G</p>
+<p style="text-align: justify;">+ Thử cắm vào cổng usb khác</p>
+<p style="text-align: justify;"><strong>Lỗi Usb 3G kết nối thành công nhưng không truy cập vào mạng được</strong></p>
+<p style="text-align: justify;"><em>Nguyên nhân</em></p>
+<p style="text-align: justify;">+ Bạn đang sử dụng gói cước PC nằm ngoài phạm vi địa chỉ đăng ký hoặc thiết bị Usb 3G đã bị mở khóa</p>
+<p style="text-align: justify;"><em>Cách khắc phục</em></p>
+<p style="text-align: justify;">+ Ra cửa hàng Viettel hoặc nhà cung cấp dịch vụ để đổi lại địa chỉ đăng ký cho gói cước</p>
+<p style="text-align: justify;">Trên đây là <em><strong>những lỗi Dcom 3G Viettel thường gặp</strong></em> mà các bạn cần lưu ý, hy vọng sẽ giúp được các bạn trong quá trình sử dụng. Đừng quên tham khảo nhiều loại <strong><a href="http://sim3gvivu.com/sim-3g-viettel" target="_blank">sim data 3G Viettel khuyến mãi</a></strong> hấp dẫn tại website nhé.</p>
