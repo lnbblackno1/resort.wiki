@@ -1,0 +1,11 @@
+<p style="text-align: justify;"><strong>DK50K</strong> là gói cước khuyến mãi <strong><a href="http://dangky3g.net/huong-dan-dang-ky-mien-phi-goi-va-nhan-tin-noi-mang-viettel/" target="_blank">gọi nội mạng Viettel</a></strong> hấp dẫn được tung ra cho các thuê bao có nhu cầu gọi thoại nhiều. Khi <strong><a href="http://dangky3g.net/dang-ky-goi-dk50k-viettel-500-phut-goi-noi-mang/" target="_blank">đăng ký gói DK50K Viettel</a></strong> các bạn sẽ có ngay 500 phút gọi nội mạng sử dụng trong 30 ngày chỉ với 50.000đ/lần đăng ký.</p>
+<p style="text-align: justify;"><a href="http://dangky3g.net/wp-content/uploads/2015/10/goi-dk50k-viettel.png"><img class=" size-full wp-image-5662 aligncenter" src="http://dangky3g.net/wp-content/uploads/2015/10/goi-dk50k-viettel.png" alt="gói nội mạng dk50k viettel" width="400" height="379" data-id="5662" /></a></p>
+
+<h2 style="text-align: justify;">Thông tin chi tiết gói khuyến mãi DK50K Viettel 500 phút gọi</h2>
+<p style="text-align: justify;">Đăng ký soạn: <span style="color: #ff0000;">DK50K</span> gửi <span style="color: #0000ff;">109</span></p>
+<p style="text-align: justify;">Giá cước: 50.000đ/lần đăng ký</p>
+<p style="text-align: justify;">Ưu đãi: 500 phút gọi nội mạng Viettel sử dụng trong 30 ngày</p>
+<p style="text-align: justify;">Gói cước có tự động gia hạn, để hủy gói DK50K Viettel bạn soạn tin <span style="color: #0000ff;">HUYFT</span> gửi <span style="color: #ff0000;">109</span> nhé.</p>
+<p style="text-align: justify;">Với 500 phút gọi nội mạng chỉ 50.000đ, <em><strong>gói DK50K</strong></em> thực sự là một <strong><a href="http://dangky3g.net/khuyen-mai-viettel/" target="_blank">khuyến mãi Viettel</a></strong> hoàn hảo khi bạn muốn thoải mái trò chuyện cùng người thân mà không bận tâm tới chi phí.</p>
+<p style="text-align: justify;">Xem thêm: <strong><a href="http://dangky3g.net/huong-dan-cach-ung-tien-cho-mang-viettel/" target="_blank">Cách ứng tiền Viettel</a></strong>.</p>
+<p style="text-align: justify;"><em>Chúc các bạn đăng ký gói DK50K Viettel thành công!!!</em></p>
