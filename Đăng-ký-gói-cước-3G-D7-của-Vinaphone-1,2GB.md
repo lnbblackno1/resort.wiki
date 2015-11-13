@@ -1,0 +1,13 @@
+<p style="text-align: justify;">Tin vui cho các thuê bao <a href="http://dangky3gvina.com/" target="_blank">Vinaphone</a> có nhu cầu sử dụng 3G không thường xuyên nhưng vẫn muốn có số data lớn, tốc độ cao mỗi lần sử dụng. <strong><a href="http://dangky3gvina.com/dang-ky-goi-cuoc-3g-d7-cua-vinaphone-12gb.html" target="_blank">Gói 3G D7 Vinaphone</a></strong> trọn gói có thể đáp ứng nhu cầu này của bạn với 1,2GB data sử dụng trong vòng 24h với giá cước cực rẻ chỉ 7.000đ, miễn phí cước vượt gói.</p>
+<p style="text-align: justify;"><a href="http://dangky3gvina.com/wp-content/uploads/2015/11/goi-d7-vinaphone.jpg"><img class=" size-full wp-image-1440 aligncenter" src="http://dangky3gvina.com/wp-content/uploads/2015/11/goi-d7-vinaphone.jpg" alt="gói d7 vinaphone" width="400" height="263" /></a></p>
+
+<h2 style="text-align: justify;">Chi tiết gói cước D7 Vinaphone 1,2GB chỉ 7000đ</h2>
+<p style="text-align: justify;">Thời gian khuyến mãi: Kể từ ngày 13/11/2015</p>
+<p style="text-align: justify;">+ Soan tin nhắn: <span style="color: #0000ff;">DK</span> <span style="color: #ff0000;">D7</span> gửi <span style="color: #0000ff;">888</span> để đăng ký gói D7 Vinaphone</p>
+<p style="text-align: justify;">+ Giá cước: 7.000đ/lần đăng ký</p>
+<p style="text-align: justify;">Ưu đãi: Các thuê bao đăng ký thành công <strong>gói D7 Vinaphone</strong> sẽ được sử dụng 1,2GB <a href="http://dangky3gvina.com/huong-dan-kiem-tra-dung-luong-data-3g-cua-vinaphone.html" target="_blank">data</a> tốc độ cao, miễn phí cước vượt gói trong vòng 24h kể từ thời điểm đăng ký.</p>
+<p style="text-align: justify;">+ <span style="text-decoration: underline;"><em>Gói cước D7 Vinaphone</em></span> tự động gia hạn, nếu muốn dừng sử dụng gói D7 các bạn chỉ cần soạn tin nhắn <span style="color: #0000ff;">HUY</span> <span style="color: #ff0000;">D7</span> gửi <span style="color: #0000ff;">888</span>.</p>
+<p style="text-align: justify;">Đối tượng áp dụng: Các thuê bao Vinaphone trả trước nhận được thông báo từ <a href="http://dangky3gvina.com/so-tong-dai-cham-soc-khach-hang-cua-vinaphone.html" target="_blank">tổng đài Vinaphone</a> về chương trình khuyến mãi gói D7 Vinaphone đều có thể đăng ký gói cước này.</p>
+<p style="text-align: justify;">Xem thêm: <a href="http://dangky3gvina.com/huong-dan-cac-thu-tuc-hoa-mang-vinaphone-tra-sau.html" target="_blank">Cách hòa mạng trả sau Vinaphone</a>.</p>
+<p style="text-align: justify;"><em>Chúc các bạn đăng ký gói D7 Vinaphone 1,2GB thành công!!!</em></p>
+<p style="text-align: justify;"></p>
